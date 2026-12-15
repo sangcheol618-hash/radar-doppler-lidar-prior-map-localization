@@ -1,4 +1,3 @@
-#include "radar_legacy_icp.hpp"
 #include "sigma5.hpp"
 #include <array>
 #include <chrono>
@@ -86,9 +85,6 @@ public:
         radar_T(vec(cfg["radar_T"])), lidar_T(vec(cfg["lidar_T"])),
         radar_offset(cfg["radar_offset"]), lidar_offset(cfg["lidar_offset"]) {
     set_parameter(rclcpp::Parameter("use_sim_time", true));
-    if (cfg.value("radar_map_enabled", false))
-      radar_map = std::make_unique<RadarLegacyICP>(
-          load_points(cfg["radar_map_binary"]));
     history.push_back({start, f.p, f.q});
     poses.open(out / "poses.csv");
     poses << std::setprecision(17) << "t,x,y,z,qx,qy,qz,qw\n";
@@ -127,11 +123,6 @@ private:
   Json config;
   Filter f;
   Matcher matcher;
-  std::unique_ptr<RadarLegacyICP> radar_map;
-  std::deque<std::pair<double, Points>> recent_radar;
-  double last_radar_match = -INFINITY;
-  size_t radar_blocked = 0;
-  Json radar_matches = Json::array();
   fs::path out;
   double origin, start, end, t;
   M3 radar_R, lidar_R;
@@ -358,8 +349,6 @@ private:
           f.radar(radar_R * vec(sol["radar_velocity"]), val.head<3>(), radar_T,
                   V3(.5, .5, 5));
         radars.push_back(sol);
-        if (radar_map)
-          radar_map_update(e.radar);
       }
       history.push_back({t, f.p, f.q});
       if (e.kind == 2) {
@@ -446,56 +435,6 @@ private:
     if (eof && (events.empty() || events.top().t > watermark))
       finish();
   }
-  void radar_map_update(const Eigen::MatrixXd &raw) {
-    Points world;
-    for (Eigen::Index i = 0; i < raw.rows(); ++i) {
-      V3 point = raw.row(i).head<3>().transpose();
-      if (point.allFinite() && point.norm() > .5 && point.norm() < 30)
-        world.push_back(f.q * (radar_R * point + radar_T) + f.p);
-    }
-    recent_radar.emplace_back(t, std::move(world));
-    while (!recent_radar.empty() && recent_radar.front().first < t - 1.)
-      recent_radar.pop_front();
-    if (t - last_radar_match < .95)
-      return;
-    last_radar_match = t;
-    if (!matches.empty() && matches.back()["accepted"].get<bool>() &&
-        t - origin - matches.back()["relative_s"].get<double>() <= 1.5) {
-      ++radar_blocked;
-      return;
-    }
-    Points body;
-    for (const auto &scan : recent_radar)
-      for (const auto &point : scan.second)
-        body.push_back(f.q.conjugate() * (point - f.p));
-    M4 initial = M4::Identity();
-    initial.block<3, 3>(0, 0) = f.q.toRotationMatrix();
-    initial.block<3, 1>(0, 3) = f.p;
-    auto [pose, row] = radar_map->align(body, initial);
-    row["relative_s"] = t - origin;
-    row["window_s"] = 1.;
-    row["last_lidar_accepted"] =
-        !matches.empty() && matches.back()["accepted"].get<bool>();
-    if (row["quality_accepted"].get<bool>()) {
-      Eigen::Quaterniond q(pose.block<3, 3>(0, 0));
-      q.normalize();
-      row.update(f.pose_gate(pose.block<3, 1>(0, 3), q.coeffs()));
-      row["proposed_translation_step_m"] =
-          (pose.block<3, 1>(0, 3) - f.p).norm();
-      if (row["innovation_accepted"].get<bool>()) {
-        V3 before = f.p;
-        auto before_q = f.q;
-        f.pose_update(pose.block<3, 1>(0, 3), q.coeffs());
-        row["accepted"] = true;
-        row["reason"] = "accepted";
-        row["applied_translation_step_m"] = (f.p - before).norm();
-        row["applied_rotation_step_deg"] =
-            logq(before_q.conjugate() * f.q).norm() * 180 / M_PI;
-      } else
-        row["reason"] = row["innovation_reject_reason"];
-    }
-    radar_matches.push_back(row);
-  }
   void finish() {
     if (done)
       return;
@@ -504,10 +443,6 @@ private:
     audit.close();
     save(out / "matches.json", matches);
     save(out / "radar_solutions.json", radars);
-    save(out / "radar_map_matches.json", radar_matches);
-    size_t radar_accepted = 0;
-    for (const auto &row : radar_matches)
-      radar_accepted += row["accepted"].get<bool>();
     size_t accepted = 0;
     for (auto &row : matches)
       if (row["accepted"].get<bool>())
@@ -536,10 +471,6 @@ private:
           {"radar_updates", f.updates},
           {"icp_attempts", matches.size()},
           {"icp_accepted", accepted},
-          {"lidar_priority_enabled", bool(radar_map)},
-          {"radar_map_attempts", radar_matches.size()},
-          {"radar_map_accepted", radar_accepted},
-          {"radar_map_blocked_by_lidar", radar_blocked},
           {"last_relative_s", t - origin},
           {"wall_seconds",
            std::chrono::duration<double>(Clock::now() - began).count()},

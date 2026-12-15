@@ -83,19 +83,11 @@ def main():
     ap.add_argument('--input-plan',type=Path,help='One-sequence plan with frozen maps/calibration/reference')
     ap.add_argument('--result-root',type=Path)
     ap.add_argument('--prepare-only',action='store_true')
-    ap.add_argument('--lidar-priority',action='store_true')
     ap.add_argument('--disable-radar-speed',action='store_true')
     ap.add_argument('--cpp',action='store_true',help='Use separately built C++ sigma5 baseline; Python default unchanged')
-    ap.add_argument('--cpp-radar-map',action='store_true',help='Original repeated-map small_gicp ICP fallback in the C++ estimator')
-    ap.add_argument('--radar-pose-z-std-m',type=float,default=.3)
     ap.add_argument('--end',type=float,help='Estimator end in reference-relative seconds; bag delivery remains complete')
     args=ap.parse_args()
-    if args.cpp and args.lidar_priority:ap.error('C++ port covers Doppler-only baseline, not experimental Radar-map poses')
-    if args.cpp_radar_map and not args.cpp:ap.error('--cpp-radar-map requires --cpp')
-    if not np.isfinite(args.radar_pose_z_std_m) or args.radar_pose_z_std_m <= 0:
-        ap.error('--radar-pose-z-std-m must be positive and finite')
-    if not args.lidar_priority and args.radar_pose_z_std_m != .3:
-        ap.error('--radar-pose-z-std-m requires --lidar-priority')
+    if not args.cpp:ap.error('--cpp is required (the C++ estimator is the only implementation in this repository)')
     rate=float(os.environ.get('PLAYBACK_RATE','0.5'))
     if not 0<rate<=1:raise ValueError('PLAYBACK_RATE must be in (0,1]')
     if not args.input_plan and args.sequence not in ['clean','clean_data2','smoke18','smoke20']:
@@ -104,7 +96,7 @@ def main():
     manifest,key=prepare(args.sequence,args.input_plan)
     if args.prepare_only:
         print('Prepared, no localization executed:',manifest['plan']);return
-    parent=args.result_root or ROOT/('outputs/lidar_priority_live_bag' if args.lidar_priority else 'outputs/sigma5_live_bag');parent.mkdir(parents=True,exist_ok=True)
+    parent=args.result_root or ROOT/'outputs/sigma5_live_bag';parent.mkdir(parents=True,exist_ok=True)
     out=Path(tempfile.mkdtemp(prefix=args.sequence+'_',dir=parent))
     (out/'input_manifest.json').write_text(json.dumps(manifest,indent=2))
     env=dict(os.environ,OMP_NUM_THREADS='4',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
@@ -113,18 +105,11 @@ def main():
     print(f'Bag duration {manifest["duration_s"]:.1f}s; playback about {manifest["duration_s"]/rate/60:.1f}min; no RViz.',flush=True)
     try:
         with (out/'node.log').open('w') as log,(out/'player.log').open('w') as playerlog:
-            command=[sys.executable,str(ROOT/'scripts/live_prior_map_sigma5.py'),
-                '--plan',manifest['plan'],'--sequence',key,'--output',str(out)]
-            if args.lidar_priority:command.append('--lidar-priority')
-            if args.disable_radar_speed:command.append('--disable-radar-speed')
-            command.extend(['--radar-pose-z-std-m',str(args.radar_pose_z_std_m)])
-            if args.end is not None:command.extend(['--end',str(args.end)])
-            if args.cpp:
-                from prepare_sigma5_cpp import prepare as prepare_cpp
-                binary=ROOT/'cpp_localization/build/sigma5_node'
-                if not binary.exists():raise RuntimeError('Build cpp_localization first')
-                config=prepare_cpp(manifest['plan'],key,out,args.end,args.disable_radar_speed,args.cpp_radar_map)
-                command=[str(binary),'--config',str(config)]
+            from prepare_sigma5_cpp import prepare as prepare_cpp
+            binary=ROOT/'cpp_localization/build/sigma5_node'
+            if not binary.exists():raise RuntimeError('Build cpp_localization first')
+            config=prepare_cpp(manifest['plan'],key,out,args.end,args.disable_radar_speed)
+            command=[str(binary),'--config',str(config)]
             node=subprocess.Popen(command,cwd=ROOT,env=env,
                 stdout=log,stderr=subprocess.STDOUT,start_new_session=True)
             deadline=time.monotonic()+60

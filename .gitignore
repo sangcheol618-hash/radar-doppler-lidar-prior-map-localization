@@ -1,4 +1,3 @@
-third_party/
 cpp_localization/build/
 __pycache__/
 *.pyc

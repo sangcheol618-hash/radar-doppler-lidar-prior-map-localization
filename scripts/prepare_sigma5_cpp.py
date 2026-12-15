@@ -9,7 +9,7 @@ from prepare_hospital_radar_validation import digest
 ROOT=Path(__file__).resolve().parents[1]
 
 
-def prepare(plan_path,sequence,output,end=None,disable_radar=False,radar_map=False):
+def prepare(plan_path,sequence,output,end=None,disable_radar=False):
     plan=json.loads(Path(plan_path).read_text());item=plan['sequences'][sequence]
     for key in ('map','calibration'):
         if digest(Path(plan[key]))!=plan[key+'_sha256']:raise ValueError('Hash mismatch '+key)
@@ -52,22 +52,6 @@ def prepare(plan_path,sequence,output,end=None,disable_radar=False,radar_map=Fal
             'C++ point-to-point ICP reproduces Open3D 0.19 voxel origin, Umeyama, nearest-radius and convergence logic; not linked to Open3D.',
             'Floating-point and correspondence accumulation order can differ between implementations.',
             'Python prepares inputs and evaluates results; all online filtering, IRLS, deskew, ICP and ROS2 scheduling are C++.'])
-    if radar_map:
-        sys.modules['open3d.ml']=types.ModuleType('open3d.ml')
-        import open3d as o3d
-        map_path=ROOT/'outputs/hospital_radar_map_layers_v1/radar_repeated.pcd'
-        radar_binary=output/'radar_repeated.xyz_float64.bin'
-        xyz=np.asarray(o3d.io.read_point_cloud(str(map_path)).points)@np.asarray(plan['radar_map_rotation']).T
-        if len(xyz)!=16633:raise ValueError('Unexpected repeated map point count')
-        np.asarray(xyz,dtype='<f8').tofile(radar_binary)
-        config.update(radar_map_enabled=True,radar_map_binary=str(radar_binary))
-        settings.update(lidar_priority_enabled=True,radar_map=str(map_path),radar_map_sha256=digest(map_path),
-            radar_map_registration=dict(implementation='original small_gicp C++ ICP',window_s=1.,
-                query_and_target_voxel_m=.25,cutoff_m=.5,max_iterations=100,num_threads=4,
-                min_inliers=20,min_fitness=.3,max_rmse_m=.3,pose_std_m=.1,pose_std_deg=2,
-                policy='Attempt ~1Hz only when latest LiDAR update failed or older than 1.5s',
-                no_online_repeat_filter=True,no_added_prediction_prior=True),
-            radar_registration_source_sha256=digest(ROOT/'references/small_gicp/src/small_gicp/registration/registration_helper.cpp'))
     (output/'cpp_config.json').write_text(json.dumps(config,indent=2)+'\n')
     (output/'settings.json').write_text(json.dumps(settings,indent=2)+'\n')
     return output/'cpp_config.json'

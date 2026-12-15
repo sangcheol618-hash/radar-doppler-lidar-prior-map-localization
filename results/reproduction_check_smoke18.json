@@ -30,5 +30,27 @@
     }
   },
   "delivery": "completed, no missing/late messages, 0 unprocessed events in both runs",
-  "scope": "Smoke18 only, one machine; Smoke19/20, Clean Data2/3, map building and ROS 1 bag conversion were not re-run. Bit-exact agreement is on one machine and toolchain; other CPUs/BLAS builds may differ in the last digits (and OFF is chaotic once diverged)."
+  "scope": "Smoke18 only, one machine; Smoke19/20, Clean Data2/3, map building and ROS 1 bag conversion were not re-run. Bit-exact agreement is on one machine and toolchain; other CPUs/BLAS builds may differ in the last digits (and OFF is chaotic once diverged).",
+  "after_cleanup": {
+    "what": "Repeated after removing the unused Radar-map registration code (small_gicp, python bindings, related flags); clean build (no third-party download) and full Smoke18 replay at 0.5x for Doppler ON and OFF.",
+    "doppler_on": {
+      "position_rmse_m": [
+        0.8728,
+        0.8728
+      ],
+      "estimated_pose_rows_identical": 13376,
+      "error_samples_identical": 1205,
+      "lidar_accept_sequence_identical": "86/121"
+    },
+    "doppler_off": {
+      "position_rmse_m": [
+        576.4964,
+        576.4964
+      ],
+      "estimated_pose_rows_identical": 13376,
+      "error_samples_identical": 1205,
+      "lidar_accept_sequence_identical": "31/121"
+    },
+    "result": "identical to the released results"
+  }
 }

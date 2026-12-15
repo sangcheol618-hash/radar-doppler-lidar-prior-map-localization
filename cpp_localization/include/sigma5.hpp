@@ -62,16 +62,4 @@ struct Pose {
 Pose interpolate(const std::vector<Pose> &history, double t);
 Points deskew(const Points &body, const std::vector<double> &times,
               const std::vector<Pose> &history, const Filter &f);
-// Experimental map correction; never invoked by the frozen ROS2 baseline.
-class RadarCorrespondenceMatcher {
-public:
-  explicit RadarCorrespondenceMatcher(const Points &map);
-  ~RadarCorrespondenceMatcher();
-  Json correct(const Points &query, const Points &heldout, const V3 &origin,
-               int mode) const;
-
-private:
-  struct Impl;
-  std::unique_ptr<Impl> impl;
-};
 } // namespace sigma5

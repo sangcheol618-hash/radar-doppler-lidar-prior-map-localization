@@ -37,13 +37,13 @@ normal segment with OFF. All tables (CSV) are in `results/tables/`, figures in `
 - One run per condition, three smoke sequences, one building.
 
 ## Reproduce
-Ubuntu 22.04, ROS 2 Humble, system Python 3.10 (`export PATH=/usr/bin:$PATH` if pyenv/conda shadows it), CMake, Eigen3, pybind11.
+Ubuntu 22.04, ROS 2 Humble, system Python 3.10 (`export PATH=/usr/bin:$PATH` if pyenv/conda shadows it), CMake, Eigen3, BLAS/LAPACK.
 
 ```bash
 # 1) Recompute the table above from the released results (numpy only)
 python3 scripts/verify_results.py
 
-# 2) Build the estimator (fetches small_gicp at a pinned commit)
+# 2) Build the estimator
 bash scripts/build_sigma5_cpp.sh
 
 # 3) Re-run a sequence from the sensor data (inputs below are not included)
@@ -68,4 +68,4 @@ Videos: `python3 scripts/make_video.py Smoke18` (from released results);
 ## Data and license
 Data: **SNAIL-Radar-Indoor** (Han et al., ISPRS J. Photogramm. Remote Sens. 242, 2026, https://snail-radar-indoor.github.io/), under ODbL 1.0 /
 DbCL 1.0. The videos in `media/` are produced works visualising that data; the raw data, the prior map and the reference trajectories are not
-included. Built with ideas and tools from FAST-LIO2 and small_gicp (MIT). Code: MIT License.
+included. Built with ideas from FAST-LIO2 (prior-map construction). Code: MIT License.
