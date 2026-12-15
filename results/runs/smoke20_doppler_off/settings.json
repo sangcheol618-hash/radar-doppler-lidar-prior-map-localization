@@ -1,0 +1,49 @@
+{
+  "algorithm": "C++ port of sigma5 15-state ESKF + fixed-map point-to-point ICP",
+  "plan": "<ROOT>/outputs/sigma5_bag_inputs/smoke20/plan.json",
+  "sequence": "smoke",
+  "reference_origin_s": 1759916108.713195,
+  "reference": "<ROOT>/outputs/data20_fusion_inputs_v1/reference.csv",
+  "reference_sha256": "a6a766015fec619b9d58b1faa1f10b1748e79d54c20bfc20aff710757ec067a6",
+  "start_relative_s": 5,
+  "end_relative_s": 113.39967179298401,
+  "radar_sigma_xyz_mps": [
+    0.5,
+    0.5,
+    5.0
+  ],
+  "radar_speed_enabled": false,
+  "radar_used_all_intervals": false,
+  "innovation_gate": "nis_angle15",
+  "map": "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/map.pcd",
+  "map_sha256": "c02b5d7afbdc159d0182df44dac72ff9266287aa7b46adacf6db864662948997",
+  "calibration_sha256": "df4748a8bd86dd46b866b7e135a452de0b5b0c1ac732bb20a872de8adcd0e045",
+  "initialization": "Reference p/q and centered +/-0.1s velocity once at +5s; zero IMU biases",
+  "lidar_processing": "~1Hz; stride6; voxel0.2; estimated-history deskew; ICP30 iterations, radius1m",
+  "timestamp_reorder_hold_s": 0.25,
+  "lidar_priority_enabled": false,
+  "radar_numeric_precision": "float32 normalization/residuals/weights/output, double DGELSD solve, matching system NumPy baseline",
+  "executable_sha256": "8a8b261a18fb0d347c075507579700f8290be6944392cbe82361ef685a2055d1",
+  "source_sha256": {
+    "<ROOT>/cpp_localization/CMakeLists.txt": "6a27e143ac45886f73d271a4dcea525e68d3b7a0f95089ff08db839b78dc7def",
+    "<ROOT>/cpp_localization/include/radar_legacy_icp.hpp": "2d158321b24822c4338f5cdeffab325c647830d8980c5a26c9aa1351e716046a",
+    "<ROOT>/cpp_localization/include/sigma5.hpp": "9bf0c2d7ea99deb1204ee509c35041833e3fff03af4fe72dc6a028eca8ad55d4",
+    "<ROOT>/cpp_localization/port_manifest.json": "9e770cd8e004bf14f672a3b18156d4995d70bc83d9f208e154af5f1233c8f707",
+    "<ROOT>/cpp_localization/src/bindings.cpp": "75185c0a0cf6bf5ab4af6ebaa2a08bf76e6f60e3382d2753f30dfcd7c285be20",
+    "<ROOT>/cpp_localization/src/filter.cpp": "816e1716f116f1ba4bdf00081027cddcd6a403bbef6dd40af2b67ee703399af2",
+    "<ROOT>/cpp_localization/src/geometry.cpp": "022565b03238c4d9104b6a5c7cd6f24ca52f1e64ed158f0e810ad3fc8d973443",
+    "<ROOT>/cpp_localization/src/irls_float.cpp": "453a22e802288859ff823991c403eb6af072e68c166e9ea67b85e99333fd6e58",
+    "<ROOT>/cpp_localization/src/node.cpp": "782757812efba913e0b0970fca6acab2880bd648ec2dd853e9a9ae8940dff343",
+    "<ROOT>/cpp_localization/src/radar_correspondence.cpp": "a15d4692abd04e0f8189d95be6bae9d7b76e930e14455bb8cdb7f5f2dc68baa0",
+    "<ROOT>/cpp_localization/src/radar_legacy_icp.cpp": "95075b49df2b3c00d8fec0d0d817cb27ab922d321e03a438846cdbc05df2eea1",
+    "<ROOT>/cpp_localization/src/test_radar_legacy_icp.cpp": "d1d184fd0521f02d1a2fd72269f89b469d806cfd97a7763b7a7b83284fdc3e05"
+  },
+  "map_binary_sha256": "a1fe4ef31df57e43f3f62c5a4aab95b61fab30571363eff61470b9fae4b81245",
+  "caveats": [
+    "Reference is not independent GT; initialization supplied, not global localization.",
+    "Original provisional noise/covariance, quality and NIS gates retained.",
+    "C++ point-to-point ICP reproduces Open3D 0.19 voxel origin, Umeyama, nearest-radius and convergence logic; not linked to Open3D.",
+    "Floating-point and correspondence accumulation order can differ between implementations.",
+    "Python prepares inputs and evaluates results; all online filtering, IRLS, deskew, ICP and ROS2 scheduling are C++."
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "online_bag_replay": true,
+  "posthoc_alignment": false,
+  "independent_gt": false,
+  "reference_kind": "Public method-generated reference, pre-aligned to fixed map",
+  "metrics": {
+    "ate_position_m": {
+      "samples": 403,
+      "rmse": 0.22324004770266803,
+      "median": 0.1638069321779172,
+      "p95": 0.39876189003741613,
+      "max": 0.6072351937362183
+    },
+    "ate_orientation_deg": {
+      "samples": 403,
+      "rmse": 1.9228044390262384,
+      "median": 1.3074230028198006,
+      "p95": 3.557714838784388,
+      "max": 4.291213747332547
+    },
+    "rpe_seconds": {
+      "1": {
+        "translation_m": {
+          "samples": 393,
+          "rmse": 0.09974881745389882,
+          "median": 0.06032017882154764,
+          "p95": 0.20314253162371926,
+          "max": 0.3551067219314564
+        },
+        "rotation_deg": {
+          "samples": 393,
+          "rmse": 1.0269516769973548,
+          "median": 0.579620873201751,
+          "p95": 2.1463381546917284,
+          "max": 3.182215528872317
+        }
+      },
+      "5": {
+        "translation_m": {
+          "samples": 353,
+          "rmse": 0.1973200378457053,
+          "median": 0.15037741452757075,
+          "p95": 0.35331493877741244,
+          "max": 0.5022634732201037
+        },
+        "rotation_deg": {
+          "samples": 353,
+          "rmse": 2.488329785292453,
+          "median": 1.0018357670004048,
+          "p95": 5.686896443061904,
+          "max": 7.118095415004618
+        }
+      }
+    },
+    "compared_interval_s": [
+      5.0078136920928955,
+      45.29614806175232
+    ],
+    "excluded_interpolated_samples": 0,
+    "endpoint_error_m": 0.239843524827158
+  },
+  "phases": [],
+  "runtime": {
+    "completed": true,
+    "error": null,
+    "icp_accepted": 41,
+    "icp_attempts": 41,
+    "last_relative_s": 45.29614806175232,
+    "late_discarded": {
+      "imu": 0,
+      "lidar": 0,
+      "radar": 0
+    },
+    "lidar_priority_enabled": false,
+    "max_header_gap_s": {
+      "imu": 0.0220339298248291,
+      "lidar": 0.11068964004516602,
+      "radar": 0.10595202445983887
+    },
+    "processing_wall_p50_p95_max_s": [
+      6.801e-06,
+      0.00029506745,
+      0.019582292
+    ],
+    "queue_peak_events": 52,
+    "radar_map_accepted": 0,
+    "radar_map_attempts": 0,
+    "radar_map_blocked_by_lidar": 0,
+    "radar_updates": 361,
+    "received_messages": {
+      "imu": 4611,
+      "lidar": 461,
+      "radar": 461
+    },
+    "unprocessed_queue_events": 0,
+    "wall_seconds": 97.754283819,
+    "clock_lag_p50_p95_max_s": [
+      0.4279211759567261,
+      0.4483387231826782,
+      0.45802855491638184
+    ],
+    "expected_messages": {
+      "/imu/data": 4611,
+      "/livox/lidar": 461,
+      "/ti_mmwave/radar_scan_pcl_0": 461
+    },
+    "missing_from_bag_counts": {
+      "imu": 0,
+      "lidar": 0,
+      "radar": 0
+    }
+  },
+  "validity_notes": [
+    "No post-hoc SE3 alignment or scale fitting.",
+    "Reference used once for initial p/q/v, then only offline evaluation.",
+    "ATE is fixed-frame error; RPE is SE3 relative error at 1s and 5s, sampled at 10Hz.",
+    "Nonzero missing/late counts, excessive latency or incomplete duration invalidate a real-time performance claim.",
+    "Released normal/smoke labels are evaluation categories, not switching inputs."
+  ]
+}

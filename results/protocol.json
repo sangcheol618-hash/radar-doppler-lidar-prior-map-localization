@@ -1,0 +1,100 @@
+{
+  "method": "C++ ESKF: IMU propagation + valid LiDAR prior-map poses; optional Radar Doppler only",
+  "radar_velocity_sigma_xyz_mps": [
+    0.5,
+    0.5,
+    5.0
+  ],
+  "nis_threshold": 22.4577444848253,
+  "rotation_guard_deg": 15,
+  "online_repeat_filter": false,
+  "added_pose_prior": false,
+  "multicandidate_matcher": false,
+  "per_sequence_tuning": false,
+  "posthoc_alignment": false,
+  "independent_gt": false,
+  "initialization": "Reference p/q/v once at +5s; no reference use during tracking",
+  "clean_data3_note": "Mapping-sequence consistency check, not independent generalization evidence",
+  "sensor_duration_s": 1249.558236574,
+  "cases": [
+    {
+      "name": "Clean Data3 (mapping sequence)",
+      "sequence": "clean",
+      "plan": "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_clean_plan.json",
+      "duration_s": 437.470827818,
+      "source_bag": "<ROOT>/data/hospital/clean/20251008_7E/data3_2025-10-08-15-31-15/bag/data3_2025-10-08-15-31-15-004.bag",
+      "source_bag_bytes": 2352674187,
+      "source_bag_mtime_ns": 1791446807185406384
+    },
+    {
+      "name": "Clean Data2",
+      "sequence": "clean_data2",
+      "plan": "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_clean_data2_plan.json",
+      "duration_s": 46.097723123,
+      "source_bag": "<ROOT>/data/hospital/clean/20251008_7E/data2_2025-10-08-15-23-27/bag/data2_2025-10-08-15-23-27.bag",
+      "source_bag_bytes": 247940557,
+      "source_bag_mtime_ns": 1791447220146471042
+    },
+    {
+      "name": "Smoke18",
+      "sequence": "smoke18",
+      "plan": "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_smoke18_plan.json",
+      "duration_s": 126.690740145,
+      "source_bag": "<ROOT>/data/hospital/smoke/20251008_7E/data18_2025-10-08-17-30-04/bag/data18_2025-10-08-17-30-04.bag",
+      "source_bag_bytes": 681111173,
+      "source_bag_mtime_ns": 1791447253659943402
+    },
+    {
+      "name": "Smoke19",
+      "sequence": "additional_data19_2025-10-08-17-32-24",
+      "plan": "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_additional_data19_2025-10-08-17-32-24_plan.json",
+      "duration_s": 118.510449663,
+      "source_bag": "<ROOT>/data/hospital/smoke/20251008_7E/data19_2025-10-08-17-32-24/bag/data19_2025-10-08-17-32-24.bag",
+      "source_bag_bytes": 636962507,
+      "source_bag_mtime_ns": 1791447255513915568
+    },
+    {
+      "name": "Smoke20",
+      "sequence": "smoke20",
+      "plan": "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_smoke20_plan.json",
+      "duration_s": 114.744791447,
+      "source_bag": "<ROOT>/data/hospital/smoke/20251008_7E/data20_2025-10-08-17-35-07/bag/data20_2025-10-08-17-35-07.bag",
+      "source_bag_bytes": 616616060,
+      "source_bag_mtime_ns": 1791447251510975836
+    }
+  ],
+  "sha256": {
+    "<ROOT>/cpp_localization/build/sigma5_node": "8a8b261a18fb0d347c075507579700f8290be6944392cbe82361ef685a2055d1",
+    "<ROOT>/scripts/run_sigma5_bag.sh": "ca8236b08e9dcacefb5e22e6050e5c7e1fc3dad777cb9d8cf45630fb37fe6454",
+    "<ROOT>/scripts/run_sigma5_bag.py": "9052e87968f0f0665f63e383121da8b1f588ea0713a63b1f2128b6f9b3a03efb",
+    "<ROOT>/scripts/prepare_sigma5_cpp.py": "d0da993d5bdcd9569c2b12c835d3c0b3ca8e0b637330462fd98a7cbefe11abe1",
+    "<ROOT>/scripts/evaluate_live_sigma5.py": "bfea487c2259d0636ff1b568b2223f605018688985d4bff76d90130af8bb0c83",
+    "<ROOT>/scripts/run_7e_cpp_fixed_suite.py": "3758b396f2440791ca1ce9cd614e4018777a24bdb11789265160656ea9f67406",
+    "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_clean_plan.json": "aef949459fa4833a5f4313e7faec61f0faf617db708c69f65d9545ae39decb97",
+    "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/map.pcd": "c02b5d7afbdc159d0182df44dac72ff9266287aa7b46adacf6db864662948997",
+    "<ROOT>/dataset_tools/config/calib_config.yaml": "df4748a8bd86dd46b866b7e135a452de0b5b0c1ac732bb20a872de8adcd0e045",
+    "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/reference.csv": "9cce11f85dc40656e965173cd58a975798967d9f2459381ae96ab58b0e8bceb9",
+    "<ROOT>/outputs/sigma5_bag_inputs/clean/ros2_bag_with_radar/metadata.yaml": "0f4243a563ac93f16c8d24e6879a5674ca0df9efa1a8d03c5fab6d6626cc4972",
+    "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_clean_data2_plan.json": "33efdfad866785542db35020fcab19f7bd55880811d06d4fd71890e507358f0a",
+    "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_data2_oar598_h/reference.csv": "0303e3c57ab52ce425c1dff77289430952afd8ed1d9df3f3ed0db8b91e9b84ab",
+    "<ROOT>/outputs/sigma5_bag_inputs/clean_data2/ros2_bag_with_radar/metadata.yaml": "5d01cf1d8f8c7e093d53521477b10ec992b14eecf6736dd06869bd1b34125697",
+    "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_smoke18_plan.json": "afd72820fcf6df16a20ba8c18b4ae372cf663fec64875734d91c2b324c698641",
+    "<ROOT>/baselines/fastlio_icp/outputs/hospital_smoke_data18_2dzgscc0/reference.csv": "4ce695476d051d1275b6b5a4e4832298cb839919cc0b4d2af709d8c5ca91be11",
+    "<ROOT>/outputs/sigma5_bag_inputs/smoke18/ros2_bag_with_radar/metadata.yaml": "fec65e41c5c0f66c2b272b297a5260e29402bcf4b2d462e195a77961f24ebf36",
+    "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_additional_data19_2025-10-08-17-32-24_plan.json": "59d98fc560ed0c31f56669febfa989bc965d8c25dc994c04f47cb309d1d6d2ae",
+    "<ROOT>/outputs/additional_localization_20261011_v1/data19_2025-10-08-17-32-24/reference.csv": "35803276573241d60562d0f5680a2eb14e238b5eac69e8d1a08d1980804a9348",
+    "<ROOT>/outputs/sigma5_bag_inputs/additional_data19_2025-10-08-17-32-24/ros2_bag_with_radar/metadata.yaml": "98aac7d2dee498b72b61b9901f48a81f485b6762e4e346a45a11555f75204132",
+    "<ROOT>/outputs/7e_paper_suite_v1/protocol_v1_smoke20_plan.json": "83724121cfb41c6eaa29bd45775c0fc53ee3d501c42f8283aa065dd9d8825d02",
+    "<ROOT>/outputs/data20_fusion_inputs_v1/reference.csv": "a6a766015fec619b9d58b1faa1f10b1748e79d54c20bfc20aff710757ec067a6",
+    "<ROOT>/outputs/sigma5_bag_inputs/smoke20/ros2_bag_with_radar/metadata.yaml": "8173141fce2f84b9d43df091e36dd1beb785360b3b4b7fe9352f44850f0139f0",
+    "<ROOT>/scripts/run_7e_paper_suite.py": "4313a5648c9dbb5bbee3b58ff7e6cf249092b88cf5ab4b4c75cc94646a7cf45e",
+    "<ROOT>/scripts/run_7e_paper_suite.sh": "8e9b0bf81e7b93d7f233da9edb8b457459c7550fdb019e22fda46d7e56599aad"
+  },
+  "radar_map_enabled": false,
+  "variants": [
+    "doppler_on",
+    "doppler_off"
+  ],
+  "mapping_consistency_variant": "doppler_on",
+  "baseline_scope": "Same estimator with Doppler disabled, not IMU-only for the full sequence"
+}

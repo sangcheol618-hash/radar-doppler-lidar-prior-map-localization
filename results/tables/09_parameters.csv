@@ -1,0 +1,26 @@
+﻿parameter,value,unit,note
+Radar velocity std XYZ,"0.5,0.5,5.0",m/s,fixed provisional diagonal measurement noise
+LiDAR pose position std,0.1,m,fixed provisional isotropic measurement noise
+LiDAR pose orientation std,2,deg,fixed provisional isotropic measurement noise
+Radar/LiDAR point range,0.5 to 30,m,valid point filtering
+Radar IRLS epsilon,1e-5,m/s residual numeric stabilizer,w=1/(abs(residual)+epsilon)
+Radar IRLS max iterations,1000,iterations,convergence required
+Radar IRLS convergence,1e-6*(1+norm(v)),m/s,velocity increment criterion
+Radar inlier residual,0.3,m/s,"diagnostic inliers, strict less-than"
+Radar minimum points/inliers,8,points,rank and geometry gates additionally applied
+Radar inlier design condition max,10,dimensionless,"singular-value ratio, not squared information condition"
+LiDAR subsampling stride,6,valid points,before deskew
+LiDAR source/map voxel,0.2,m,centroid voxel downsample
+LiDAR ICP cutoff,1.0,m,strict nearest-neighbor radius
+LiDAR ICP max iterations,30,iterations,point-to-point Umeyama
+LiDAR ICP convergence,1e-6,fitness and RMSE differences,both required; convergence flag not a separate acceptance gate
+LiDAR min correspondences,20,points,quality gate
+LiDAR min fitness,0.3,fraction,matched / downsampled query points
+LiDAR max supported RMSE,0.3,m,inlier-only residual
+Pose NIS maximum,22.4577444848253,dimensionless,6-dimensional residual
+Pose rotation increment maximum,15,deg,linearization safeguard
+Sensor-time reorder buffer,0.25,s,future IMU interpolation; not zero-latency
+Radar timestamp offset,-0.1,s,official configuration; applied once
+Gravity magnitude,9.81,m/s^2,fixed world Z down
+Bag playback rate,0.5,relative speed,not sensor frequency; not proof of 1x realtime
+Initial reference-relative time,5,s,reference p/q/v provided once

@@ -1,0 +1,16 @@
+﻿sequence,topic,message_count,bag_duration_s,mean_messages_per_bag_second,note
+Clean Data3 (mapping sequence),/imu/data,43748,437.470827818,100.0020966385452,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Clean Data3 (mapping sequence),/ti_mmwave/radar_scan_pcl_0,4374,437.470827818,9.998380970490004,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Clean Data3 (mapping sequence),/livox/lidar,4374,437.470827818,9.998380970490004,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Clean Data2,/imu/data,4611,46.097723123,100.02663228499864,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Clean Data2,/livox/lidar,461,46.097723123,10.000493923961043,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Clean Data2,/ti_mmwave/radar_scan_pcl_0,461,46.097723123,10.000493923961043,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke18,/imu/data,12670,126.690740145,100.00730902273473,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke18,/livox/lidar,1267,126.690740145,10.000730902273473,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke18,/ti_mmwave/radar_scan_pcl_0,1267,126.690740145,10.000730902273473,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke19,/imu/data,11852,118.510449663,100.00805864548414,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke19,/ti_mmwave/radar_scan_pcl_0,1185,118.510449663,9.999118249653957,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke19,/livox/lidar,1185,118.510449663,9.999118249653957,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke20,/imu/data,11476,114.744791447,100.01325424257452,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke20,/ti_mmwave/radar_scan_pcl_0,1147,114.744791447,9.996096428741108,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency
+Smoke20,/livox/lidar,1147,114.744791447,9.996096428741108,Count divided by full bag duration; NOT guaranteed nominal rate or retained LiDAR-update frequency

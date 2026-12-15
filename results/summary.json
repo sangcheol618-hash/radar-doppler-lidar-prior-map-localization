@@ -1,0 +1,711 @@
+{
+  "rows": [
+    {
+      "name": "Clean Data3 (mapping sequence)",
+      "variant": "doppler_on",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/clean_doppler_on/runs/clean_thl64qy7",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 4318,
+          "rmse": 0.054526426698793665,
+          "median": 0.04126589910937903,
+          "p95": 0.09885557366835723,
+          "max": 0.2318903005447025
+        },
+        "ate_orientation_deg": {
+          "samples": 4318,
+          "rmse": 1.39399603759958,
+          "median": 1.3060895125994278,
+          "p95": 2.1687330579613104,
+          "max": 3.383039911065785
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 4308,
+              "rmse": 0.03722562051201704,
+              "median": 0.02873412132139351,
+              "p95": 0.06691034139032544,
+              "max": 0.1889810863644065
+            },
+            "rotation_deg": {
+              "samples": 4308,
+              "rmse": 0.7067665512033834,
+              "median": 0.4913529314578361,
+              "p95": 1.3650470975625018,
+              "max": 3.2536050729849997
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 4268,
+              "rmse": 0.09810597352807161,
+              "median": 0.07451235172429387,
+              "p95": 0.18222262534544692,
+              "max": 0.3170423342172188
+            },
+            "rotation_deg": {
+              "samples": 4268,
+              "rmse": 1.1856585282412964,
+              "median": 0.8175650602727753,
+              "p95": 2.261979171030419,
+              "max": 3.752780530722544
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.005952835083008,
+          436.7968008518219
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 0.013544087457790914
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": null,
+      "smoke_position_max_m": null,
+      "smoke_orientation_rmse_deg": null,
+      "lidar_reapproval": []
+    },
+    {
+      "name": "Clean Data2",
+      "variant": "doppler_on",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/clean_data2_doppler_on/runs/clean_data2_4e5o07p3",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 403,
+          "rmse": 0.22324004770266803,
+          "median": 0.1638069321779172,
+          "p95": 0.39876189003741613,
+          "max": 0.6072351937362183
+        },
+        "ate_orientation_deg": {
+          "samples": 403,
+          "rmse": 1.9228044390262384,
+          "median": 1.3074230028198006,
+          "p95": 3.557714838784388,
+          "max": 4.291213747332547
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 393,
+              "rmse": 0.09974881745389882,
+              "median": 0.06032017882154764,
+              "p95": 0.20314253162371926,
+              "max": 0.3551067219314564
+            },
+            "rotation_deg": {
+              "samples": 393,
+              "rmse": 1.0269516769973548,
+              "median": 0.579620873201751,
+              "p95": 2.1463381546917284,
+              "max": 3.182215528872317
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 353,
+              "rmse": 0.1973200378457053,
+              "median": 0.15037741452757075,
+              "p95": 0.35331493877741244,
+              "max": 0.5022634732201037
+            },
+            "rotation_deg": {
+              "samples": 353,
+              "rmse": 2.488329785292453,
+              "median": 1.0018357670004048,
+              "p95": 5.686896443061904,
+              "max": 7.118095415004618
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.0078136920928955,
+          45.29614806175232
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 0.239843524827158
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": null,
+      "smoke_position_max_m": null,
+      "smoke_orientation_rmse_deg": null,
+      "lidar_reapproval": []
+    },
+    {
+      "name": "Clean Data2",
+      "variant": "doppler_off",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/clean_data2_doppler_off/runs/clean_data2_lr3_81ai",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 403,
+          "rmse": 0.23893030954483438,
+          "median": 0.167739572281523,
+          "p95": 0.4742525903525886,
+          "max": 0.6178942755506853
+        },
+        "ate_orientation_deg": {
+          "samples": 403,
+          "rmse": 2.0156260940914383,
+          "median": 1.4000898335977292,
+          "p95": 3.639981542340551,
+          "max": 4.348882905074308
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 393,
+              "rmse": 0.12799931414074625,
+              "median": 0.06599516395207948,
+              "p95": 0.255501954274348,
+              "max": 0.5061369206974057
+            },
+            "rotation_deg": {
+              "samples": 393,
+              "rmse": 1.0901891413744083,
+              "median": 0.5932308559249325,
+              "p95": 2.395365278239132,
+              "max": 3.5651581776963566
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 353,
+              "rmse": 0.26219504387529324,
+              "median": 0.1777802924294109,
+              "p95": 0.55946140434877,
+              "max": 1.0607574157875352
+            },
+            "rotation_deg": {
+              "samples": 353,
+              "rmse": 2.552086447530973,
+              "median": 0.9885067596610454,
+              "p95": 5.883002155182573,
+              "max": 7.145070318690105
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.0078136920928955,
+          45.29614806175232
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 0.2771680397507998
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": null,
+      "smoke_position_max_m": null,
+      "smoke_orientation_rmse_deg": null,
+      "lidar_reapproval": []
+    },
+    {
+      "name": "Smoke18",
+      "variant": "doppler_on",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke18_doppler_on/runs/smoke18_664s39qu",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 1205,
+          "rmse": 0.8728460108814379,
+          "median": 0.7606735869079707,
+          "p95": 1.7039334237905082,
+          "max": 2.3347103384723815
+        },
+        "ate_orientation_deg": {
+          "samples": 1205,
+          "rmse": 3.2370973148697275,
+          "median": 2.9575502805511453,
+          "p95": 5.020445185904125,
+          "max": 10.590746941235302
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 1195,
+              "rmse": 0.23883123123312675,
+              "median": 0.0761045649556663,
+              "p95": 0.3002628346465102,
+              "max": 2.129315229815804
+            },
+            "rotation_deg": {
+              "samples": 1195,
+              "rmse": 2.0459254283953587,
+              "median": 1.1227468050904967,
+              "p95": 4.200434519094966,
+              "max": 9.756062684599723
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 1155,
+              "rmse": 0.5620123763146533,
+              "median": 0.3360546684379377,
+              "p95": 1.0972469626579695,
+              "max": 2.162389137456792
+            },
+            "rotation_deg": {
+              "samples": 1155,
+              "rmse": 3.3412570823242898,
+              "median": 2.278655151471191,
+              "p95": 6.199543953159927,
+              "max": 11.646089776076652
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.007273435592651,
+          125.49861121177673
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 0.07378495677642982
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": 1.2283847990052212,
+      "smoke_position_max_m": 2.296352609812876,
+      "smoke_orientation_rmse_deg": 3.7079650503474313,
+      "lidar_reapproval": [
+        {
+          "smoke_end_s": 57.70056986808777,
+          "next_normal_end_s": 65.49363899230957,
+          "next_normal_attempts": 8,
+          "next_normal_accepted": 8,
+          "first_lidar_reapproval_delay_s": 0.39919042587280273,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        },
+        {
+          "smoke_end_s": 84.7009630203247,
+          "next_normal_end_s": 125.7998697757721,
+          "next_normal_attempts": 41,
+          "next_normal_accepted": 41,
+          "first_lidar_reapproval_delay_s": 0.3989572525024414,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        }
+      ]
+    },
+    {
+      "name": "Smoke18",
+      "variant": "doppler_off",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke18_doppler_off/runs/smoke18_fq7x8oy8",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 1205,
+          "rmse": 576.4964092514037,
+          "median": 63.12526969480966,
+          "p95": 1361.6566589341448,
+          "max": 1585.2551648002136
+        },
+        "ate_orientation_deg": {
+          "samples": 1205,
+          "rmse": 11.427983723583825,
+          "median": 11.262045677806801,
+          "p95": 19.143695717217465,
+          "max": 20.143548801212482
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 1195,
+              "rmse": 18.958585418465333,
+              "median": 8.518095554570419,
+              "p95": 35.79738490549948,
+              "max": 38.33927008840685
+            },
+            "rotation_deg": {
+              "samples": 1195,
+              "rmse": 2.071808075258098,
+              "median": 1.1294329467869038,
+              "p95": 4.008355008031135,
+              "max": 9.795920547035838
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 1155,
+              "rmse": 93.10222699838148,
+              "median": 42.70293286505415,
+              "p95": 175.59508488829013,
+              "max": 187.26031563358856
+            },
+            "rotation_deg": {
+              "samples": 1155,
+              "rmse": 3.355827743378461,
+              "median": 2.1730619840149736,
+              "p95": 6.2543322815021325,
+              "max": 11.892024437365002
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.007273435592651,
+          125.49861121177673
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 1585.2551648002136
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": 137.37832320667454,
+      "smoke_position_max_m": 350.8126366053317,
+      "smoke_orientation_rmse_deg": 9.08403978516682,
+      "lidar_reapproval": [
+        {
+          "smoke_end_s": 57.70056986808777,
+          "next_normal_end_s": 65.49363899230957,
+          "next_normal_attempts": 8,
+          "next_normal_accepted": 0,
+          "first_lidar_reapproval_delay_s": null,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        },
+        {
+          "smoke_end_s": 84.7009630203247,
+          "next_normal_end_s": 125.7998697757721,
+          "next_normal_attempts": 41,
+          "next_normal_accepted": 0,
+          "first_lidar_reapproval_delay_s": null,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        }
+      ]
+    },
+    {
+      "name": "Smoke19",
+      "variant": "doppler_on",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/additional_data19_2025-10-08-17-32-24_doppler_on/runs/additional_data19_2025-10-08-17-32-24_9speoncl",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 1122,
+          "rmse": 1.5244710879514558,
+          "median": 1.3397227788234205,
+          "p95": 2.3642051564504194,
+          "max": 3.32363396967759
+        },
+        "ate_orientation_deg": {
+          "samples": 1122,
+          "rmse": 6.69649718158018,
+          "median": 5.908638228370875,
+          "p95": 10.57381915941938,
+          "max": 12.657146317685287
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 1112,
+              "rmse": 0.2970524725045601,
+              "median": 0.12554798432825598,
+              "p95": 0.45241208932993865,
+              "max": 2.0711798802638937
+            },
+            "rotation_deg": {
+              "samples": 1112,
+              "rmse": 2.095010191180681,
+              "median": 1.30372085748877,
+              "p95": 4.195794335834412,
+              "max": 10.355909090000411
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 1072,
+              "rmse": 0.8397246206777966,
+              "median": 0.4376533518282467,
+              "p95": 1.5813082292918919,
+              "max": 2.0143298656406095
+            },
+            "rotation_deg": {
+              "samples": 1072,
+              "rmse": 4.083344598065862,
+              "median": 3.265380766797483,
+              "p95": 7.63664454170256,
+              "max": 10.710095085329337
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.007159948348999,
+          117.20004367828369
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 2.1705358011671496
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": 1.4123236593974873,
+      "smoke_position_max_m": 2.7967281506996264,
+      "smoke_orientation_rmse_deg": 7.784010484109698,
+      "lidar_reapproval": [
+        {
+          "smoke_end_s": 53.905142068862915,
+          "next_normal_end_s": 63.09945821762085,
+          "next_normal_attempts": 9,
+          "next_normal_accepted": 7,
+          "first_lidar_reapproval_delay_s": 2.2949633598327637,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        },
+        {
+          "smoke_end_s": 87.90712022781372,
+          "next_normal_end_s": 117.50074410438538,
+          "next_normal_attempts": 30,
+          "next_normal_accepted": 30,
+          "first_lidar_reapproval_delay_s": 0.29296135902404785,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        }
+      ]
+    },
+    {
+      "name": "Smoke19",
+      "variant": "doppler_off",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/additional_data19_2025-10-08-17-32-24_doppler_off/runs/additional_data19_2025-10-08-17-32-24_74ebokvo",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 1122,
+          "rmse": 174.21361938926484,
+          "median": 45.11658878225294,
+          "p95": 393.94397934713504,
+          "max": 450.3337307832448
+        },
+        "ate_orientation_deg": {
+          "samples": 1122,
+          "rmse": 6.913025481994241,
+          "median": 4.331506567782456,
+          "p95": 13.95930543665693,
+          "max": 16.737189689185822
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 1112,
+              "rmse": 5.499891816428454,
+              "median": 3.5046666806787616,
+              "p95": 9.932922075130277,
+              "max": 10.535261532637012
+            },
+            "rotation_deg": {
+              "samples": 1112,
+              "rmse": 2.0764611184198403,
+              "median": 1.2870857856048707,
+              "p95": 4.074346456399199,
+              "max": 10.48218932952329
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 1072,
+              "rmse": 27.090529449930717,
+              "median": 17.52049425145634,
+              "p95": 48.47024692707053,
+              "max": 51.409733928221875
+            },
+            "rotation_deg": {
+              "samples": 1072,
+              "rmse": 3.8603224765360866,
+              "median": 3.2067538298502534,
+              "p95": 6.676503429270062,
+              "max": 10.218935022041046
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.007159948348999,
+          117.20004367828369
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 450.3337307832448
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": 87.05227957005931,
+      "smoke_position_max_m": 189.21572904226744,
+      "smoke_orientation_rmse_deg": 4.743876346799044,
+      "lidar_reapproval": [
+        {
+          "smoke_end_s": 53.905142068862915,
+          "next_normal_end_s": 63.09945821762085,
+          "next_normal_attempts": 9,
+          "next_normal_accepted": 0,
+          "first_lidar_reapproval_delay_s": null,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        },
+        {
+          "smoke_end_s": 87.90712022781372,
+          "next_normal_end_s": 117.50074410438538,
+          "next_normal_attempts": 30,
+          "next_normal_accepted": 0,
+          "first_lidar_reapproval_delay_s": null,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        }
+      ]
+    },
+    {
+      "name": "Smoke20",
+      "variant": "doppler_on",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke20_doppler_on/runs/smoke20_nswz56c0",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 1084,
+          "rmse": 0.5006094953777709,
+          "median": 0.515327859920233,
+          "p95": 0.7789996758694087,
+          "max": 1.0008445617634767
+        },
+        "ate_orientation_deg": {
+          "samples": 1084,
+          "rmse": 3.3795734954393706,
+          "median": 2.9941295597787656,
+          "p95": 5.847654255928322,
+          "max": 9.077325829709062
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 1074,
+              "rmse": 0.11114290309349437,
+              "median": 0.06372524629805862,
+              "p95": 0.21045385701121913,
+              "max": 0.6035929030132455
+            },
+            "rotation_deg": {
+              "samples": 1074,
+              "rmse": 1.7833586574631408,
+              "median": 0.9636422392554147,
+              "p95": 3.6097756566317605,
+              "max": 7.075639212443755
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 1034,
+              "rmse": 0.257196608685777,
+              "median": 0.21996491500276183,
+              "p95": 0.45826616605453746,
+              "max": 0.6323941804893475
+            },
+            "rotation_deg": {
+              "samples": 1034,
+              "rmse": 3.5764510112259926,
+              "median": 2.4707426775267987,
+              "p95": 6.9160096459363976,
+              "max": 9.225832337599197
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.017330646514893,
+          113.3984637260437
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 0.05458084499556429
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": 0.6195360935321622,
+      "smoke_position_max_m": 0.82135014069295,
+      "smoke_orientation_rmse_deg": 4.7276800382090745,
+      "lidar_reapproval": [
+        {
+          "smoke_end_s": 59.11380481719971,
+          "next_normal_end_s": 69.10008883476257,
+          "next_normal_attempts": 9,
+          "next_normal_accepted": 9,
+          "first_lidar_reapproval_delay_s": 0.9861283302307129,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        },
+        {
+          "smoke_end_s": 79.11380887031555,
+          "next_normal_end_s": 113.6996717453003,
+          "next_normal_attempts": 34,
+          "next_normal_accepted": 34,
+          "first_lidar_reapproval_delay_s": 0.9899182319641113,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        }
+      ]
+    },
+    {
+      "name": "Smoke20",
+      "variant": "doppler_off",
+      "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke20_doppler_off/runs/smoke20_xvj37k50",
+      "metrics": {
+        "ate_position_m": {
+          "samples": 1084,
+          "rmse": 74.87121384616545,
+          "median": 7.093624109692856,
+          "p95": 177.92389841441076,
+          "max": 212.1965357521138
+        },
+        "ate_orientation_deg": {
+          "samples": 1084,
+          "rmse": 4.229347803202171,
+          "median": 4.145613971865059,
+          "p95": 6.656442974374585,
+          "max": 9.849447165579969
+        },
+        "rpe_seconds": {
+          "1": {
+            "translation_m": {
+              "samples": 1074,
+              "rmse": 2.84095791076259,
+              "median": 1.2983196671681885,
+              "p95": 5.89731311318965,
+              "max": 6.666699488419415
+            },
+            "rotation_deg": {
+              "samples": 1074,
+              "rmse": 1.8043952430642125,
+              "median": 0.9177234526573661,
+              "p95": 3.6098093206875608,
+              "max": 7.007634709967767
+            }
+          },
+          "5": {
+            "translation_m": {
+              "samples": 1034,
+              "rmse": 13.739147653968912,
+              "median": 6.541282369729906,
+              "p95": 28.158028400962845,
+              "max": 31.971436510090907
+            },
+            "rotation_deg": {
+              "samples": 1034,
+              "rmse": 3.4226337810541754,
+              "median": 2.4712511880180683,
+              "p95": 6.243409709828034,
+              "max": 9.228056188141135
+            }
+          }
+        },
+        "compared_interval_s": [
+          5.017330646514893,
+          113.3984637260437
+        ],
+        "excluded_interpolated_samples": 0,
+        "endpoint_error_m": 212.1965357521138
+      },
+      "delivery_valid": true,
+      "smoke_position_rmse_m": 25.584736812676603,
+      "smoke_position_max_m": 54.32939951771054,
+      "smoke_orientation_rmse_deg": 4.736292244895613,
+      "lidar_reapproval": [
+        {
+          "smoke_end_s": 59.11380481719971,
+          "next_normal_end_s": 69.10008883476257,
+          "next_normal_attempts": 9,
+          "next_normal_accepted": 0,
+          "first_lidar_reapproval_delay_s": null,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        },
+        {
+          "smoke_end_s": 79.11380887031555,
+          "next_normal_end_s": 113.6996717453003,
+          "next_normal_attempts": 34,
+          "next_normal_accepted": 0,
+          "first_lidar_reapproval_delay_s": null,
+          "note": "First accepted LiDAR update, not proof of accurate or stable recovery"
+        }
+      ]
+    }
+  ],
+  "independent_gt": false,
+  "posthoc_alignment": false,
+  "comparison": "Same C++ filter, initialization, IMU model, LiDAR map/matching/gates. Only Doppler update enabled/disabled.",
+  "radar_map_enabled": false,
+  "limitations": [
+    "OFF is an internal Radar ablation, not a tuned external LiDAR-IMU benchmark.",
+    "Method-generated reference; initialization supplied once at +5s.",
+    "Mapping Clean Data3 is a consistency check only.",
+    "Released smoke labels categorize evaluation; not used for switching.",
+    "No LiDAR reapproval is censored at end of next normal segment; do not report zero delay."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "map": "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/map.pcd",
+  "map_sha256": "c02b5d7afbdc159d0182df44dac72ff9266287aa7b46adacf6db864662948997",
+  "calibration": "<ROOT>/dataset_tools/config/calib_config.yaml",
+  "calibration_sha256": "df4748a8bd86dd46b866b7e135a452de0b5b0c1ac732bb20a872de8adcd0e045",
+  "radar_to_body_R": [
+    [
+      0.9884115994148585,
+      -0.11994027960880577,
+      0.09304213813924696
+    ],
+    [
+      0.10301326963610635,
+      0.9801815859404949,
+      0.16921088872189913
+    ],
+    [
+      -0.1114933918267808,
+      -0.15766543029636385,
+      0.9811782894400091
+    ]
+  ],
+  "radar_to_body_T": [
+    0.024778,
+    0.12718433,
+    0.07102811
+  ],
+  "radar_time_offset_s": -0.1,
+  "radar_map": "<ROOT>/outputs/hospital_radar_map_layers_v1/radar_repeated.pcd",
+  "radar_map_sha256": "32ae844f95b915a122fbf0d0f78a6382ea67250fda5173e71e9a74906526350d",
+  "radar_map_rotation": [
+    [
+      0.970886708946856,
+      0.0018545594469517959,
+      0.23953195820098877
+    ],
+    [
+      0.0018545594469517959,
+      0.9998818618363687,
+      -0.015258537934361658
+    ],
+    [
+      -0.23953195820098877,
+      0.015258537934361658,
+      0.9707685707832249
+    ]
+  ],
+  "radar_map_rotation_source": "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/settings.json",
+  "sequences": {
+    "smoke": {
+      "sequence": "data20_2025-10-08-17-35-07",
+      "bag": "<ROOT>/data/hospital/smoke/20251008_7E/data20_2025-10-08-17-35-07/bag/data20_2025-10-08-17-35-07.bag",
+      "cache": "<ROOT>/outputs/data20_fusion_inputs_v1/radar_imu.npz",
+      "cache_sha256": "1154493a692610fd3f34a8b51b225dc188a6c43f833e493a90471883df2384f8",
+      "reference": "<ROOT>/outputs/data20_fusion_inputs_v1/reference.csv",
+      "reference_sha256": "a6a766015fec619b9d58b1faa1f10b1748e79d54c20bfc20aff710757ec067a6",
+      "reference_labels": "<ROOT>/outputs/data20_fusion_inputs_v1/reference_labels.csv",
+      "reference_origin_s": 1759916108.713195,
+      "radar_solutions": "<ROOT>/outputs/data20_fusion_inputs_v1/radar_solutions.json",
+      "radar_solutions_sha256": "d53bfd6766bdcc786286ca9f1961cfd71ae2357f9d25d98d2280e385198bd055",
+      "alignment": "<ROOT>/outputs/additional_smoke_alignment/batch_6eHwRU/data20_2025-10-08-17-35-07/alignment.json",
+      "alignment_sha256": "974a84955c26a9e4f4f16f4fb8100b5ce6eeb50deff0425369956655e5031685",
+      "raw_reference": "<ROOT>/data/hospital/smoke/20251008_7E/data20_2025-10-08-17-35-07/reference/smoke_traj_with_label/plot/data20_tum_smoke.txt",
+      "raw_reference_sha256": "ca2ecbb0d1786cac8a1a5907a840fa72c5efa9df1f9dfd6d959ae30fe4b657c4",
+      "fixed_map_from_reference": [
+        [
+          0.9957259159236629,
+          -0.0887058923098661,
+          0.025713129476827207,
+          -0.03134974811812875
+        ],
+        [
+          0.08782605942986324,
+          0.9955711192289005,
+          0.033536992147998455,
+          0.0043792694916907704
+        ],
+        [
+          -0.028574177905999747,
+          -0.03113536938633092,
+          0.9991066535311292,
+          0.022884412878292845
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "radar_frames": 1147,
+      "radar_accepted": 973,
+      "duration_s": 113.59967184066772,
+      "imu_messages": 11476,
+      "evaluation_caution": "Provisional coordinate alignment: middle-normal mismatch about 0.71m; fixed transform unchanged throughout",
+      "reference_kind": "public"
+    }
+  }
+}

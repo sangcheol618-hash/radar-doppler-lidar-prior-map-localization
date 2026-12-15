@@ -1,0 +1,231 @@
+{
+  "online_bag_replay": true,
+  "posthoc_alignment": false,
+  "independent_gt": false,
+  "reference_kind": "Public method-generated reference, pre-aligned to fixed map",
+  "metrics": {
+    "ate_position_m": {
+      "samples": 1084,
+      "rmse": 0.5006094953777709,
+      "median": 0.515327859920233,
+      "p95": 0.7789996758694087,
+      "max": 1.0008445617634767
+    },
+    "ate_orientation_deg": {
+      "samples": 1084,
+      "rmse": 3.3795734954393706,
+      "median": 2.9941295597787656,
+      "p95": 5.847654255928322,
+      "max": 9.077325829709062
+    },
+    "rpe_seconds": {
+      "1": {
+        "translation_m": {
+          "samples": 1074,
+          "rmse": 0.11114290309349437,
+          "median": 0.06372524629805862,
+          "p95": 0.21045385701121913,
+          "max": 0.6035929030132455
+        },
+        "rotation_deg": {
+          "samples": 1074,
+          "rmse": 1.7833586574631408,
+          "median": 0.9636422392554147,
+          "p95": 3.6097756566317605,
+          "max": 7.075639212443755
+        }
+      },
+      "5": {
+        "translation_m": {
+          "samples": 1034,
+          "rmse": 0.257196608685777,
+          "median": 0.21996491500276183,
+          "p95": 0.45826616605453746,
+          "max": 0.6323941804893475
+        },
+        "rotation_deg": {
+          "samples": 1034,
+          "rmse": 3.5764510112259926,
+          "median": 2.4707426775267987,
+          "p95": 6.9160096459363976,
+          "max": 9.225832337599197
+        }
+      }
+    },
+    "compared_interval_s": [
+      5.017330646514893,
+      113.3984637260437
+    ],
+    "excluded_interpolated_samples": 0,
+    "endpoint_error_m": 0.05458084499556429
+  },
+  "phases": [
+    {
+      "start_s": 0.0,
+      "end_s": 43.69940900802612,
+      "released_smoke_state": 0,
+      "position_m": {
+        "samples": 387,
+        "rmse": 0.4313477138758067,
+        "median": 0.18751442489389786,
+        "p95": 0.7394490918879042,
+        "max": 0.780982389014911
+      },
+      "orientation_deg": {
+        "samples": 387,
+        "rmse": 2.436768182490369,
+        "median": 1.5358260668092731,
+        "p95": 4.135429834433584,
+        "max": 8.358501369607191
+      },
+      "endpoint_error_m": 0.7556310666858861,
+      "icp_accepted": 39,
+      "icp_attempts": 39
+    },
+    {
+      "start_s": 43.69940900802612,
+      "end_s": 59.11380481719971,
+      "released_smoke_state": 1,
+      "position_m": {
+        "samples": 154,
+        "rmse": 0.6647365667931491,
+        "median": 0.6593360373652012,
+        "p95": 0.795594924061444,
+        "max": 0.82135014069295
+      },
+      "orientation_deg": {
+        "samples": 154,
+        "rmse": 4.339349568165828,
+        "median": 4.486591974016468,
+        "p95": 5.894300710447352,
+        "max": 6.570130726713945
+      },
+      "endpoint_error_m": 0.8186953598563611,
+      "icp_accepted": 12,
+      "icp_attempts": 16
+    },
+    {
+      "start_s": 59.11380481719971,
+      "end_s": 69.10008883476257,
+      "released_smoke_state": 0,
+      "position_m": {
+        "samples": 100,
+        "rmse": 0.6984021518517589,
+        "median": 0.7079440476733326,
+        "p95": 0.7771034429019757,
+        "max": 0.9561812742870699
+      },
+      "orientation_deg": {
+        "samples": 100,
+        "rmse": 2.677410667252746,
+        "median": 2.7288282905889387,
+        "p95": 3.3233224386916067,
+        "max": 3.5272945709734893
+      },
+      "endpoint_error_m": 0.569546294961826,
+      "icp_accepted": 9,
+      "icp_attempts": 9
+    },
+    {
+      "start_s": 69.10008883476257,
+      "end_s": 79.11380887031555,
+      "released_smoke_state": 1,
+      "position_m": {
+        "samples": 100,
+        "rmse": 0.5426125540780473,
+        "median": 0.5471781835982887,
+        "p95": 0.5993428800667653,
+        "max": 0.6259094461366216
+      },
+      "orientation_deg": {
+        "samples": 100,
+        "rmse": 5.270038377644658,
+        "median": 4.567094683782692,
+        "p95": 8.08701463542402,
+        "max": 9.077325829709062
+      },
+      "endpoint_error_m": 0.6259094461366216,
+      "icp_accepted": 4,
+      "icp_attempts": 11
+    },
+    {
+      "start_s": 79.11380887031555,
+      "end_s": 113.6996717453003,
+      "released_smoke_state": 0,
+      "position_m": {
+        "samples": 343,
+        "rmse": 0.3945231737357498,
+        "median": 0.1388735001239725,
+        "p95": 0.8623509672457044,
+        "max": 1.0008445617634767
+      },
+      "orientation_deg": {
+        "samples": 343,
+        "rmse": 3.279490298962179,
+        "median": 3.204266977497223,
+        "p95": 4.881747529476591,
+        "max": 8.373925584722734
+      },
+      "endpoint_error_m": 0.05458084499556429,
+      "icp_accepted": 34,
+      "icp_attempts": 34
+    }
+  ],
+  "runtime": {
+    "completed": true,
+    "error": null,
+    "icp_accepted": 98,
+    "icp_attempts": 109,
+    "last_relative_s": 113.3984637260437,
+    "late_discarded": {
+      "imu": 0,
+      "lidar": 0,
+      "radar": 0
+    },
+    "lidar_priority_enabled": false,
+    "max_header_gap_s": {
+      "imu": 0.05011272430419922,
+      "lidar": 0.10797929763793945,
+      "radar": 0.10535287857055664
+    },
+    "processing_wall_p50_p95_max_s": [
+      6.712e-06,
+      0.0002775373999999998,
+      0.017688233
+    ],
+    "queue_peak_events": 54,
+    "radar_map_accepted": 0,
+    "radar_map_attempts": 0,
+    "radar_map_blocked_by_lidar": 0,
+    "radar_updates": 921,
+    "received_messages": {
+      "imu": 11476,
+      "lidar": 1147,
+      "radar": 1147
+    },
+    "unprocessed_queue_events": 0,
+    "wall_seconds": 235.086911083,
+    "clock_lag_p50_p95_max_s": [
+      0.4247443675994873,
+      0.4471529483795166,
+      0.4593648910522461
+    ],
+    "expected_messages": {
+      "/imu/data": 11476,
+      "/ti_mmwave/radar_scan_pcl_0": 1147,
+      "/livox/lidar": 1147
+    },
+    "missing_from_bag_counts": {
+      "imu": 0,
+      "lidar": 0,
+      "radar": 0
+    }
+  },
+  "validity_notes": [
+    "No post-hoc SE3 alignment or scale fitting.",
+    "Reference used once for initial p/q/v, then only offline evaluation.",
+    "ATE is fixed-frame error; RPE is SE3 relative error at 1s and 5s, sampled at 10Hz.",
+    "Nonzero missing/late counts, excessive latency or incomplete duration invalidate a real-time performance claim.",
+    "Released normal/smoke labels are evaluation categories, not switching inputs."
+  ]
+}

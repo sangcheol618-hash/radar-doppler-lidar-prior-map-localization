@@ -1,0 +1,59 @@
+{
+  "map": "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/map.pcd",
+  "map_sha256": "c02b5d7afbdc159d0182df44dac72ff9266287aa7b46adacf6db864662948997",
+  "calibration": "<ROOT>/dataset_tools/config/calib_config.yaml",
+  "calibration_sha256": "df4748a8bd86dd46b866b7e135a452de0b5b0c1ac732bb20a872de8adcd0e045",
+  "radar_to_body_R": [
+    [
+      0.9884115994148585,
+      -0.11994027960880577,
+      0.09304213813924696
+    ],
+    [
+      0.10301326963610635,
+      0.9801815859404949,
+      0.16921088872189913
+    ],
+    [
+      -0.1114933918267808,
+      -0.15766543029636385,
+      0.9811782894400091
+    ]
+  ],
+  "radar_to_body_T": [
+    0.024778,
+    0.12718433,
+    0.07102811
+  ],
+  "radar_time_offset_s": -0.1,
+  "radar_map": "<ROOT>/outputs/hospital_radar_map_layers_v1/radar_repeated.pcd",
+  "radar_map_sha256": "32ae844f95b915a122fbf0d0f78a6382ea67250fda5173e71e9a74906526350d",
+  "radar_map_rotation": [
+    [
+      0.970886708946856,
+      0.0018545594469517959,
+      0.23953195820098877
+    ],
+    [
+      0.0018545594469517959,
+      0.9998818618363687,
+      -0.015258537934361658
+    ],
+    [
+      -0.23953195820098877,
+      0.015258537934361658,
+      0.9707685707832249
+    ]
+  ],
+  "radar_map_rotation_source": "<ROOT>/baselines/fastlio_icp/outputs/hospital_clean_ue5xsba9/settings.json",
+  "sequences": {
+    "smoke": {
+      "bag": "<ROOT>/data/hospital/smoke/20251008_7E/data19_2025-10-08-17-32-24/bag/data19_2025-10-08-17-32-24.bag",
+      "reference": "<ROOT>/outputs/additional_localization_20261011_v1/data19_2025-10-08-17-32-24/reference.csv",
+      "reference_sha256": "35803276573241d60562d0f5680a2eb14e238b5eac69e8d1a08d1980804a9348",
+      "reference_labels": "<ROOT>/outputs/additional_localization_20261011_v1/data19_2025-10-08-17-32-24/reference_labels.csv",
+      "reference_origin_s": 1759915945.712911,
+      "reference_kind": "public"
+    }
+  }
+}

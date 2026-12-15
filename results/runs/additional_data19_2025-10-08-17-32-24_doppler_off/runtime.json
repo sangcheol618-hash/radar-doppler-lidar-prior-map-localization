@@ -1,0 +1,35 @@
+{
+  "completed": true,
+  "error": null,
+  "icp_accepted": 29,
+  "icp_attempts": 113,
+  "last_relative_s": 117.20004367828369,
+  "late_discarded": {
+    "imu": 0,
+    "lidar": 0,
+    "radar": 0
+  },
+  "lidar_priority_enabled": false,
+  "max_header_gap_s": {
+    "imu": 0.02776026725769043,
+    "lidar": 0.10923504829406738,
+    "radar": 0.10570716857910156
+  },
+  "processing_wall_p50_p95_max_s": [
+    7.336e-06,
+    0.000273882,
+    0.023848722
+  ],
+  "queue_peak_events": 52,
+  "radar_map_accepted": 0,
+  "radar_map_attempts": 0,
+  "radar_map_blocked_by_lidar": 0,
+  "radar_updates": 0,
+  "received_messages": {
+    "imu": 11852,
+    "lidar": 1185,
+    "radar": 1185
+  },
+  "unprocessed_queue_events": 0,
+  "wall_seconds": 242.66728678
+}

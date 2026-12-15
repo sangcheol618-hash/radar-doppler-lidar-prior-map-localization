@@ -1,0 +1,34 @@
+{
+  "what": "Full Smoke18 re-run (Doppler ON and OFF) with a binary freshly built from a clean clone of this repository, replaying the ROS 2 bag at 0.5x.",
+  "date": "2026-12-15",
+  "released_vs_rerun": {
+    "doppler_on": {
+      "position_rmse_m": [
+        0.8728,
+        0.8728
+      ],
+      "orientation_rmse_deg": [
+        3.237,
+        3.237
+      ],
+      "samples": 1205,
+      "max_abs_position_error_difference_m": 0.0,
+      "lidar_updates_accepted_of_attempted": "86/121 in both"
+    },
+    "doppler_off": {
+      "position_rmse_m": [
+        576.4964,
+        576.4964
+      ],
+      "orientation_rmse_deg": [
+        11.428,
+        11.428
+      ],
+      "samples": 1205,
+      "max_abs_position_error_difference_m": 0.0,
+      "lidar_updates_accepted_of_attempted": "31/121 in both"
+    }
+  },
+  "delivery": "completed, no missing/late messages, 0 unprocessed events in both runs",
+  "scope": "Smoke18 only, one machine; Smoke19/20, Clean Data2/3, map building and ROS 1 bag conversion were not re-run. Bit-exact agreement is on one machine and toolchain; other CPUs/BLAS builds may differ in the last digits (and OFF is chaotic once diverged)."
+}

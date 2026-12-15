@@ -1,0 +1,1694 @@
+[
+  {
+    "name": "Clean Data3 (mapping sequence)",
+    "sequence": "clean",
+    "variant": "doppler_on",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/clean_doppler_on/runs/clean_thl64qy7",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 4318,
+        "rmse": 0.054526426698793665,
+        "median": 0.04126589910937903,
+        "p95": 0.09885557366835723,
+        "max": 0.2318903005447025
+      },
+      "ate_orientation_deg": {
+        "samples": 4318,
+        "rmse": 1.39399603759958,
+        "median": 1.3060895125994278,
+        "p95": 2.1687330579613104,
+        "max": 3.383039911065785
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 4308,
+            "rmse": 0.03722562051201704,
+            "median": 0.02873412132139351,
+            "p95": 0.06691034139032544,
+            "max": 0.1889810863644065
+          },
+          "rotation_deg": {
+            "samples": 4308,
+            "rmse": 0.7067665512033834,
+            "median": 0.4913529314578361,
+            "p95": 1.3650470975625018,
+            "max": 3.2536050729849997
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 4268,
+            "rmse": 0.09810597352807161,
+            "median": 0.07451235172429387,
+            "p95": 0.18222262534544692,
+            "max": 0.3170423342172188
+          },
+          "rotation_deg": {
+            "samples": 4268,
+            "rmse": 1.1856585282412964,
+            "median": 0.8175650602727753,
+            "p95": 2.261979171030419,
+            "max": 3.752780530722544
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.005952835083008,
+        436.7968008518219
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 0.013544087457790914
+    },
+    "phases": [],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 432,
+      "icp_attempts": 432,
+      "last_relative_s": 436.7968008518219,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.025866031646728516,
+        "lidar": 0.10956501960754395,
+        "radar": 0.11175179481506348
+      },
+      "processing_wall_p50_p95_max_s": [
+        6.451e-06,
+        0.00029332499999999993,
+        0.036089366
+      ],
+      "queue_peak_events": 53,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 4121,
+      "received_messages": {
+        "imu": 43748,
+        "lidar": 4374,
+        "radar": 4374
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 880.633632812,
+      "clock_lag_p50_p95_max_s": [
+        0.40326738357543945,
+        0.4484861850738525,
+        0.4767632484436035
+      ],
+      "expected_messages": {
+        "/imu/data": 43748,
+        "/ti_mmwave/radar_scan_pcl_0": 4374,
+        "/livox/lidar": 4374
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Clean Data2",
+    "sequence": "clean_data2",
+    "variant": "doppler_on",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/clean_data2_doppler_on/runs/clean_data2_4e5o07p3",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 403,
+        "rmse": 0.22324004770266803,
+        "median": 0.1638069321779172,
+        "p95": 0.39876189003741613,
+        "max": 0.6072351937362183
+      },
+      "ate_orientation_deg": {
+        "samples": 403,
+        "rmse": 1.9228044390262384,
+        "median": 1.3074230028198006,
+        "p95": 3.557714838784388,
+        "max": 4.291213747332547
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 393,
+            "rmse": 0.09974881745389882,
+            "median": 0.06032017882154764,
+            "p95": 0.20314253162371926,
+            "max": 0.3551067219314564
+          },
+          "rotation_deg": {
+            "samples": 393,
+            "rmse": 1.0269516769973548,
+            "median": 0.579620873201751,
+            "p95": 2.1463381546917284,
+            "max": 3.182215528872317
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 353,
+            "rmse": 0.1973200378457053,
+            "median": 0.15037741452757075,
+            "p95": 0.35331493877741244,
+            "max": 0.5022634732201037
+          },
+          "rotation_deg": {
+            "samples": 353,
+            "rmse": 2.488329785292453,
+            "median": 1.0018357670004048,
+            "p95": 5.686896443061904,
+            "max": 7.118095415004618
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.0078136920928955,
+        45.29614806175232
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 0.239843524827158
+    },
+    "phases": [],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 41,
+      "icp_attempts": 41,
+      "last_relative_s": 45.29614806175232,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.0220339298248291,
+        "lidar": 0.11068964004516602,
+        "radar": 0.10595202445983887
+      },
+      "processing_wall_p50_p95_max_s": [
+        6.801e-06,
+        0.00029506745,
+        0.019582292
+      ],
+      "queue_peak_events": 52,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 361,
+      "received_messages": {
+        "imu": 4611,
+        "lidar": 461,
+        "radar": 461
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 97.754283819,
+      "clock_lag_p50_p95_max_s": [
+        0.4279211759567261,
+        0.4483387231826782,
+        0.45802855491638184
+      ],
+      "expected_messages": {
+        "/imu/data": 4611,
+        "/livox/lidar": 461,
+        "/ti_mmwave/radar_scan_pcl_0": 461
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Clean Data2",
+    "sequence": "clean_data2",
+    "variant": "doppler_off",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/clean_data2_doppler_off/runs/clean_data2_lr3_81ai",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 403,
+        "rmse": 0.23893030954483438,
+        "median": 0.167739572281523,
+        "p95": 0.4742525903525886,
+        "max": 0.6178942755506853
+      },
+      "ate_orientation_deg": {
+        "samples": 403,
+        "rmse": 2.0156260940914383,
+        "median": 1.4000898335977292,
+        "p95": 3.639981542340551,
+        "max": 4.348882905074308
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 393,
+            "rmse": 0.12799931414074625,
+            "median": 0.06599516395207948,
+            "p95": 0.255501954274348,
+            "max": 0.5061369206974057
+          },
+          "rotation_deg": {
+            "samples": 393,
+            "rmse": 1.0901891413744083,
+            "median": 0.5932308559249325,
+            "p95": 2.395365278239132,
+            "max": 3.5651581776963566
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 353,
+            "rmse": 0.26219504387529324,
+            "median": 0.1777802924294109,
+            "p95": 0.55946140434877,
+            "max": 1.0607574157875352
+          },
+          "rotation_deg": {
+            "samples": 353,
+            "rmse": 2.552086447530973,
+            "median": 0.9885067596610454,
+            "p95": 5.883002155182573,
+            "max": 7.145070318690105
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.0078136920928955,
+        45.29614806175232
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 0.2771680397507998
+    },
+    "phases": [],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 41,
+      "icp_attempts": 41,
+      "last_relative_s": 45.29614806175232,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.0220339298248291,
+        "lidar": 0.11068964004516602,
+        "radar": 0.10595202445983887
+      },
+      "processing_wall_p50_p95_max_s": [
+        6.6764999999999995e-06,
+        0.00027371449999999783,
+        0.022822718
+      ],
+      "queue_peak_events": 53,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 0,
+      "received_messages": {
+        "imu": 4611,
+        "lidar": 461,
+        "radar": 461
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 97.772245368,
+      "clock_lag_p50_p95_max_s": [
+        0.42790985107421875,
+        0.4483500003814697,
+        0.4629645347595215
+      ],
+      "expected_messages": {
+        "/imu/data": 4611,
+        "/livox/lidar": 461,
+        "/ti_mmwave/radar_scan_pcl_0": 461
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Smoke18",
+    "sequence": "smoke18",
+    "variant": "doppler_on",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke18_doppler_on/runs/smoke18_664s39qu",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 1205,
+        "rmse": 0.8728460108814379,
+        "median": 0.7606735869079707,
+        "p95": 1.7039334237905082,
+        "max": 2.3347103384723815
+      },
+      "ate_orientation_deg": {
+        "samples": 1205,
+        "rmse": 3.2370973148697275,
+        "median": 2.9575502805511453,
+        "p95": 5.020445185904125,
+        "max": 10.590746941235302
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 1195,
+            "rmse": 0.23883123123312675,
+            "median": 0.0761045649556663,
+            "p95": 0.3002628346465102,
+            "max": 2.129315229815804
+          },
+          "rotation_deg": {
+            "samples": 1195,
+            "rmse": 2.0459254283953587,
+            "median": 1.1227468050904967,
+            "p95": 4.200434519094966,
+            "max": 9.756062684599723
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 1155,
+            "rmse": 0.5620123763146533,
+            "median": 0.3360546684379377,
+            "p95": 1.0972469626579695,
+            "max": 2.162389137456792
+          },
+          "rotation_deg": {
+            "samples": 1155,
+            "rmse": 3.3412570823242898,
+            "median": 2.278655151471191,
+            "p95": 6.199543953159927,
+            "max": 11.646089776076652
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.007273435592651,
+        125.49861121177673
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 0.07378495677642982
+    },
+    "phases": [
+      {
+        "start_s": 0.0,
+        "end_s": 33.69762992858887,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 287,
+          "rmse": 0.6304302694072688,
+          "median": 0.4614818054325724,
+          "p95": 1.0086229364119852,
+          "max": 1.0312635306128795
+        },
+        "orientation_deg": {
+          "samples": 287,
+          "rmse": 2.3592774610520637,
+          "median": 2.1053002209954657,
+          "p95": 3.53011641643251,
+          "max": 7.034229053136777
+        },
+        "endpoint_error_m": 1.0129950066397904,
+        "icp_accepted": 29,
+        "icp_attempts": 29
+      },
+      {
+        "start_s": 33.69762992858887,
+        "end_s": 57.70056986808777,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 240,
+          "rmse": 1.4545930557193976,
+          "median": 1.399208205845183,
+          "p95": 2.122993560999443,
+          "max": 2.296352609812876
+        },
+        "orientation_deg": {
+          "samples": 240,
+          "rmse": 3.7303477717398668,
+          "median": 3.671530850983703,
+          "p95": 5.159043589260649,
+          "max": 5.84377939277203
+        },
+        "endpoint_error_m": 2.296352609812876,
+        "icp_accepted": 2,
+        "icp_attempts": 24
+      },
+      {
+        "start_s": 57.70056986808777,
+        "end_s": 65.49363899230957,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 78,
+          "rmse": 0.9643683844089067,
+          "median": 0.8350793256983082,
+          "p95": 1.1113062810028143,
+          "max": 2.3347103384723815
+        },
+        "orientation_deg": {
+          "samples": 78,
+          "rmse": 3.0134178351407233,
+          "median": 2.8718903871363954,
+          "p95": 3.5280704248379924,
+          "max": 4.98863991523963
+        },
+        "endpoint_error_m": 0.7275117289002351,
+        "icp_accepted": 8,
+        "icp_attempts": 8
+      },
+      {
+        "start_s": 65.49363899230957,
+        "end_s": 84.7009630203247,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 192,
+          "rmse": 0.8661925509245054,
+          "median": 0.8398489130376554,
+          "p95": 1.0985601840579733,
+          "max": 1.1328186180995925
+        },
+        "orientation_deg": {
+          "samples": 192,
+          "rmse": 3.679795199490024,
+          "median": 3.6359135475828523,
+          "p95": 5.175362861149883,
+          "max": 6.298969176285482
+        },
+        "endpoint_error_m": 1.09860377516587,
+        "icp_accepted": 6,
+        "icp_attempts": 19
+      },
+      {
+        "start_s": 84.7009630203247,
+        "end_s": 125.7998697757721,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 408,
+          "rmse": 0.44163695540014847,
+          "median": 0.15455217549451555,
+          "p95": 1.1038510321781165,
+          "max": 1.2290264643141178
+        },
+        "orientation_deg": {
+          "samples": 408,
+          "rmse": 3.2770714848430464,
+          "median": 3.3107949286161307,
+          "p95": 5.3825964579254535,
+          "max": 10.590746941235302
+        },
+        "endpoint_error_m": 0.07378495677642982,
+        "icp_accepted": 41,
+        "icp_attempts": 41
+      }
+    ],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 86,
+      "icp_attempts": 121,
+      "last_relative_s": 125.49861121177673,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.025934457778930664,
+        "lidar": 0.10572504997253418,
+        "radar": 0.1051938533782959
+      },
+      "processing_wall_p50_p95_max_s": [
+        6.946e-06,
+        0.000319507,
+        0.020749983
+      ],
+      "queue_peak_events": 52,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 1021,
+      "received_messages": {
+        "imu": 12670,
+        "lidar": 1267,
+        "radar": 1267
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 258.967466332,
+      "clock_lag_p50_p95_max_s": [
+        0.41594064235687256,
+        0.45072245597839355,
+        0.4623696804046631
+      ],
+      "expected_messages": {
+        "/imu/data": 12670,
+        "/livox/lidar": 1267,
+        "/ti_mmwave/radar_scan_pcl_0": 1267
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Smoke18",
+    "sequence": "smoke18",
+    "variant": "doppler_off",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke18_doppler_off/runs/smoke18_fq7x8oy8",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 1205,
+        "rmse": 576.4964092514037,
+        "median": 63.12526969480966,
+        "p95": 1361.6566589341448,
+        "max": 1585.2551648002136
+      },
+      "ate_orientation_deg": {
+        "samples": 1205,
+        "rmse": 11.427983723583825,
+        "median": 11.262045677806801,
+        "p95": 19.143695717217465,
+        "max": 20.143548801212482
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 1195,
+            "rmse": 18.958585418465333,
+            "median": 8.518095554570419,
+            "p95": 35.79738490549948,
+            "max": 38.33927008840685
+          },
+          "rotation_deg": {
+            "samples": 1195,
+            "rmse": 2.071808075258098,
+            "median": 1.1294329467869038,
+            "p95": 4.008355008031135,
+            "max": 9.795920547035838
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 1155,
+            "rmse": 93.10222699838148,
+            "median": 42.70293286505415,
+            "p95": 175.59508488829013,
+            "max": 187.26031563358856
+          },
+          "rotation_deg": {
+            "samples": 1155,
+            "rmse": 3.355827743378461,
+            "median": 2.1730619840149736,
+            "p95": 6.2543322815021325,
+            "max": 11.892024437365002
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.007273435592651,
+        125.49861121177673
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 1585.2551648002136
+    },
+    "phases": [
+      {
+        "start_s": 0.0,
+        "end_s": 33.69762992858887,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 287,
+          "rmse": 0.5991244710714573,
+          "median": 0.4553408322962599,
+          "p95": 0.9312151349355647,
+          "max": 1.017743461462916
+        },
+        "orientation_deg": {
+          "samples": 287,
+          "rmse": 2.412679062283845,
+          "median": 2.172207093221225,
+          "p95": 3.452484657350234,
+          "max": 7.053019313400741
+        },
+        "endpoint_error_m": 0.7836887949390228,
+        "icp_accepted": 29,
+        "icp_attempts": 29
+      },
+      {
+        "start_s": 33.69762992858887,
+        "end_s": 57.70056986808777,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 240,
+          "rmse": 8.142495589358969,
+          "median": 5.267688950469411,
+          "p95": 15.554919102249963,
+          "max": 17.384096542849843
+        },
+        "orientation_deg": {
+          "samples": 240,
+          "rmse": 4.054962851191305,
+          "median": 3.5447184301066033,
+          "p95": 4.976464913266143,
+          "max": 12.892398118487288
+        },
+        "endpoint_error_m": 17.384096542849843,
+        "icp_accepted": 2,
+        "icp_attempts": 24
+      },
+      {
+        "start_s": 57.70056986808777,
+        "end_s": 65.49363899230957,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 78,
+          "rmse": 40.60596393554088,
+          "median": 36.58177318097125,
+          "p95": 61.57102318766896,
+          "max": 64.83774564747183
+        },
+        "orientation_deg": {
+          "samples": 78,
+          "rmse": 9.72951707638658,
+          "median": 9.532369758854223,
+          "p95": 11.156005992834121,
+          "max": 12.160361624602741
+        },
+        "endpoint_error_m": 64.83774564747183,
+        "icp_accepted": 0,
+        "icp_attempts": 8
+      },
+      {
+        "start_s": 65.49363899230957,
+        "end_s": 84.7009630203247,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 192,
+          "rmse": 205.86629885169654,
+          "median": 177.93307558175934,
+          "p95": 330.97043824149085,
+          "max": 350.8126366053317
+        },
+        "orientation_deg": {
+          "samples": 192,
+          "rmse": 12.849750880306349,
+          "median": 12.743022781214323,
+          "p95": 14.302539329178718,
+          "max": 15.200753656869576
+        },
+        "endpoint_error_m": 350.8126366053317,
+        "icp_accepted": 0,
+        "icp_attempts": 19
+      },
+      {
+        "start_s": 84.7009630203247,
+        "end_s": 125.7998697757721,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 408,
+          "rmse": 980.4432125240297,
+          "median": 884.4620576541286,
+          "p95": 1507.9023185567694,
+          "max": 1585.2551648002136
+        },
+        "orientation_deg": {
+          "samples": 408,
+          "rmse": 16.617720135601875,
+          "median": 16.15964488406277,
+          "p95": 19.840619907093163,
+          "max": 20.143548801212482
+        },
+        "endpoint_error_m": 1585.2551648002136,
+        "icp_accepted": 0,
+        "icp_attempts": 41
+      }
+    ],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 31,
+      "icp_attempts": 121,
+      "last_relative_s": 125.49861121177673,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.025934457778930664,
+        "lidar": 0.10572504997253418,
+        "radar": 0.1051938533782959
+      },
+      "processing_wall_p50_p95_max_s": [
+        7.066e-06,
+        0.0002886615,
+        0.036305485
+      ],
+      "queue_peak_events": 52,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 0,
+      "received_messages": {
+        "imu": 12670,
+        "lidar": 1267,
+        "radar": 1267
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 258.96668362,
+      "clock_lag_p50_p95_max_s": [
+        0.4143296480178833,
+        0.44383662939071655,
+        0.46144771575927734
+      ],
+      "expected_messages": {
+        "/imu/data": 12670,
+        "/livox/lidar": 1267,
+        "/ti_mmwave/radar_scan_pcl_0": 1267
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Smoke19",
+    "sequence": "additional_data19_2025-10-08-17-32-24",
+    "variant": "doppler_on",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/additional_data19_2025-10-08-17-32-24_doppler_on/runs/additional_data19_2025-10-08-17-32-24_9speoncl",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 1122,
+        "rmse": 1.5244710879514558,
+        "median": 1.3397227788234205,
+        "p95": 2.3642051564504194,
+        "max": 3.32363396967759
+      },
+      "ate_orientation_deg": {
+        "samples": 1122,
+        "rmse": 6.69649718158018,
+        "median": 5.908638228370875,
+        "p95": 10.57381915941938,
+        "max": 12.657146317685287
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 1112,
+            "rmse": 0.2970524725045601,
+            "median": 0.12554798432825598,
+            "p95": 0.45241208932993865,
+            "max": 2.0711798802638937
+          },
+          "rotation_deg": {
+            "samples": 1112,
+            "rmse": 2.095010191180681,
+            "median": 1.30372085748877,
+            "p95": 4.195794335834412,
+            "max": 10.355909090000411
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 1072,
+            "rmse": 0.8397246206777966,
+            "median": 0.4376533518282467,
+            "p95": 1.5813082292918919,
+            "max": 2.0143298656406095
+          },
+          "rotation_deg": {
+            "samples": 1072,
+            "rmse": 4.083344598065862,
+            "median": 3.265380766797483,
+            "p95": 7.63664454170256,
+            "max": 10.710095085329337
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.007159948348999,
+        117.20004367828369
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 2.1705358011671496
+    },
+    "phases": [
+      {
+        "start_s": 0.0,
+        "end_s": 31.000492095947266,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 260,
+          "rmse": 0.5230566742973203,
+          "median": 0.5481513517561176,
+          "p95": 0.7847209671069441,
+          "max": 0.8133893547932232
+        },
+        "orientation_deg": {
+          "samples": 260,
+          "rmse": 2.418151533524607,
+          "median": 1.887005349495912,
+          "p95": 4.134294965779166,
+          "max": 7.83819435867721
+        },
+        "endpoint_error_m": 0.7371583116543439,
+        "icp_accepted": 26,
+        "icp_attempts": 26
+      },
+      {
+        "start_s": 31.000492095947266,
+        "end_s": 53.905142068862915,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 229,
+          "rmse": 1.5219608519290806,
+          "median": 1.3141038802718328,
+          "p95": 2.504967999065629,
+          "max": 2.7967281506996264
+        },
+        "orientation_deg": {
+          "samples": 229,
+          "rmse": 6.51732306593861,
+          "median": 4.643611728713191,
+          "p95": 10.011797880381536,
+          "max": 11.14428502861748
+        },
+        "endpoint_error_m": 2.7967281506996264,
+        "icp_accepted": 9,
+        "icp_attempts": 23
+      },
+      {
+        "start_s": 53.905142068862915,
+        "end_s": 63.09945821762085,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 92,
+          "rmse": 2.1080891398039503,
+          "median": 1.7884648200351463,
+          "p95": 3.275417130583516,
+          "max": 3.32363396967759
+        },
+        "orientation_deg": {
+          "samples": 92,
+          "rmse": 10.678693971512,
+          "median": 10.29677055985637,
+          "p95": 12.45244827220465,
+          "max": 12.657146317685287
+        },
+        "endpoint_error_m": 1.3393684909739585,
+        "icp_accepted": 7,
+        "icp_attempts": 9
+      },
+      {
+        "start_s": 63.09945821762085,
+        "end_s": 87.90712022781372,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 249,
+          "rmse": 1.3033768832703112,
+          "median": 1.1678661877464789,
+          "p95": 2.2595599657176337,
+          "max": 2.5126849502725683
+        },
+        "orientation_deg": {
+          "samples": 249,
+          "rmse": 8.78926008052285,
+          "median": 8.589267979367131,
+          "p95": 10.69993852575383,
+          "max": 12.602299253314028
+        },
+        "endpoint_error_m": 2.5126849502725683,
+        "icp_accepted": 8,
+        "icp_attempts": 25
+      },
+      {
+        "start_s": 87.90712022781372,
+        "end_s": 117.50074410438538,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 292,
+          "rmse": 2.005224661671542,
+          "median": 2.0425884359209814,
+          "p95": 2.2322389786742676,
+          "max": 2.513539247862961
+        },
+        "orientation_deg": {
+          "samples": 292,
+          "rmse": 5.655644766085512,
+          "median": 5.760647412196547,
+          "p95": 7.779906954667647,
+          "max": 10.362067423928057
+        },
+        "endpoint_error_m": 2.1705358011671496,
+        "icp_accepted": 30,
+        "icp_attempts": 30
+      }
+    ],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 80,
+      "icp_attempts": 113,
+      "last_relative_s": 117.20004367828369,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.02776026725769043,
+        "lidar": 0.10923504829406738,
+        "radar": 0.10570716857910156
+      },
+      "processing_wall_p50_p95_max_s": [
+        7.523e-06,
+        0.0002888795,
+        0.029375953
+      ],
+      "queue_peak_events": 52,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 1041,
+      "received_messages": {
+        "imu": 11852,
+        "lidar": 1185,
+        "radar": 1185
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 242.506836525,
+      "clock_lag_p50_p95_max_s": [
+        0.42460548877716064,
+        0.44910728931427,
+        0.4605073928833008
+      ],
+      "expected_messages": {
+        "/imu/data": 11852,
+        "/ti_mmwave/radar_scan_pcl_0": 1185,
+        "/livox/lidar": 1185
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Smoke19",
+    "sequence": "additional_data19_2025-10-08-17-32-24",
+    "variant": "doppler_off",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/additional_data19_2025-10-08-17-32-24_doppler_off/runs/additional_data19_2025-10-08-17-32-24_74ebokvo",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 1122,
+        "rmse": 174.21361938926484,
+        "median": 45.11658878225294,
+        "p95": 393.94397934713504,
+        "max": 450.3337307832448
+      },
+      "ate_orientation_deg": {
+        "samples": 1122,
+        "rmse": 6.913025481994241,
+        "median": 4.331506567782456,
+        "p95": 13.95930543665693,
+        "max": 16.737189689185822
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 1112,
+            "rmse": 5.499891816428454,
+            "median": 3.5046666806787616,
+            "p95": 9.932922075130277,
+            "max": 10.535261532637012
+          },
+          "rotation_deg": {
+            "samples": 1112,
+            "rmse": 2.0764611184198403,
+            "median": 1.2870857856048707,
+            "p95": 4.074346456399199,
+            "max": 10.48218932952329
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 1072,
+            "rmse": 27.090529449930717,
+            "median": 17.52049425145634,
+            "p95": 48.47024692707053,
+            "max": 51.409733928221875
+          },
+          "rotation_deg": {
+            "samples": 1072,
+            "rmse": 3.8603224765360866,
+            "median": 3.2067538298502534,
+            "p95": 6.676503429270062,
+            "max": 10.218935022041046
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.007159948348999,
+        117.20004367828369
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 450.3337307832448
+    },
+    "phases": [
+      {
+        "start_s": 0.0,
+        "end_s": 31.000492095947266,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 260,
+          "rmse": 0.5177079661243117,
+          "median": 0.5549653416365429,
+          "p95": 0.7856570173234377,
+          "max": 0.8257433601758987
+        },
+        "orientation_deg": {
+          "samples": 260,
+          "rmse": 2.441988811023469,
+          "median": 1.93466793550237,
+          "p95": 4.06430386286731,
+          "max": 7.801065308025177
+        },
+        "endpoint_error_m": 0.6873580472844377,
+        "icp_accepted": 26,
+        "icp_attempts": 26
+      },
+      {
+        "start_s": 31.000492095947266,
+        "end_s": 53.905142068862915,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 229,
+          "rmse": 11.803909885995475,
+          "median": 6.533576578003209,
+          "p95": 23.429269595361557,
+          "max": 25.9062560248385
+        },
+        "orientation_deg": {
+          "samples": 229,
+          "rmse": 3.7382425647855397,
+          "median": 3.415225928440339,
+          "p95": 6.55422429505138,
+          "max": 7.278428982067421
+        },
+        "endpoint_error_m": 25.9062560248385,
+        "icp_accepted": 3,
+        "icp_attempts": 23
+      },
+      {
+        "start_s": 53.905142068862915,
+        "end_s": 63.09945821762085,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 92,
+          "rmse": 38.63620291064243,
+          "median": 37.355600849078996,
+          "p95": 50.09644691102143,
+          "max": 51.67310039634429
+        },
+        "orientation_deg": {
+          "samples": 92,
+          "rmse": 4.244944531040193,
+          "median": 4.254427708741756,
+          "p95": 4.91443058395327,
+          "max": 5.472299885077249
+        },
+        "endpoint_error_m": 51.67310039634429,
+        "icp_accepted": 0,
+        "icp_attempts": 9
+      },
+      {
+        "start_s": 63.09945821762085,
+        "end_s": 87.90712022781372,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 249,
+          "rmse": 120.0807025944678,
+          "median": 109.4965945801064,
+          "p95": 180.3766772206221,
+          "max": 189.21572904226744
+        },
+        "orientation_deg": {
+          "samples": 249,
+          "rmse": 5.509004915299225,
+          "median": 5.635577823037857,
+          "p95": 7.495478446824219,
+          "max": 8.221858262351734
+        },
+        "endpoint_error_m": 189.21572904226744,
+        "icp_accepted": 0,
+        "icp_attempts": 25
+      },
+      {
+        "start_s": 87.90712022781372,
+        "end_s": 117.50074410438538,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 292,
+          "rmse": 322.09394856039074,
+          "median": 309.5714257682321,
+          "p95": 435.27533427795396,
+          "max": 450.3337307832448
+        },
+        "orientation_deg": {
+          "samples": 292,
+          "rmse": 11.653523615123571,
+          "median": 10.825302088187577,
+          "p95": 15.704930053652122,
+          "max": 16.737189689185822
+        },
+        "endpoint_error_m": 450.3337307832448,
+        "icp_accepted": 0,
+        "icp_attempts": 30
+      }
+    ],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 29,
+      "icp_attempts": 113,
+      "last_relative_s": 117.20004367828369,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.02776026725769043,
+        "lidar": 0.10923504829406738,
+        "radar": 0.10570716857910156
+      },
+      "processing_wall_p50_p95_max_s": [
+        7.336e-06,
+        0.000273882,
+        0.023848722
+      ],
+      "queue_peak_events": 52,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 0,
+      "received_messages": {
+        "imu": 11852,
+        "lidar": 1185,
+        "radar": 1185
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 242.66728678,
+      "clock_lag_p50_p95_max_s": [
+        0.4218994379043579,
+        0.4458061456680298,
+        0.4615185260772705
+      ],
+      "expected_messages": {
+        "/imu/data": 11852,
+        "/ti_mmwave/radar_scan_pcl_0": 1185,
+        "/livox/lidar": 1185
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Smoke20",
+    "sequence": "smoke20",
+    "variant": "doppler_on",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke20_doppler_on/runs/smoke20_nswz56c0",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 1084,
+        "rmse": 0.5006094953777709,
+        "median": 0.515327859920233,
+        "p95": 0.7789996758694087,
+        "max": 1.0008445617634767
+      },
+      "ate_orientation_deg": {
+        "samples": 1084,
+        "rmse": 3.3795734954393706,
+        "median": 2.9941295597787656,
+        "p95": 5.847654255928322,
+        "max": 9.077325829709062
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 1074,
+            "rmse": 0.11114290309349437,
+            "median": 0.06372524629805862,
+            "p95": 0.21045385701121913,
+            "max": 0.6035929030132455
+          },
+          "rotation_deg": {
+            "samples": 1074,
+            "rmse": 1.7833586574631408,
+            "median": 0.9636422392554147,
+            "p95": 3.6097756566317605,
+            "max": 7.075639212443755
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 1034,
+            "rmse": 0.257196608685777,
+            "median": 0.21996491500276183,
+            "p95": 0.45826616605453746,
+            "max": 0.6323941804893475
+          },
+          "rotation_deg": {
+            "samples": 1034,
+            "rmse": 3.5764510112259926,
+            "median": 2.4707426775267987,
+            "p95": 6.9160096459363976,
+            "max": 9.225832337599197
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.017330646514893,
+        113.3984637260437
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 0.05458084499556429
+    },
+    "phases": [
+      {
+        "start_s": 0.0,
+        "end_s": 43.69940900802612,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 387,
+          "rmse": 0.4313477138758067,
+          "median": 0.18751442489389786,
+          "p95": 0.7394490918879042,
+          "max": 0.780982389014911
+        },
+        "orientation_deg": {
+          "samples": 387,
+          "rmse": 2.436768182490369,
+          "median": 1.5358260668092731,
+          "p95": 4.135429834433584,
+          "max": 8.358501369607191
+        },
+        "endpoint_error_m": 0.7556310666858861,
+        "icp_accepted": 39,
+        "icp_attempts": 39
+      },
+      {
+        "start_s": 43.69940900802612,
+        "end_s": 59.11380481719971,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 154,
+          "rmse": 0.6647365667931491,
+          "median": 0.6593360373652012,
+          "p95": 0.795594924061444,
+          "max": 0.82135014069295
+        },
+        "orientation_deg": {
+          "samples": 154,
+          "rmse": 4.339349568165828,
+          "median": 4.486591974016468,
+          "p95": 5.894300710447352,
+          "max": 6.570130726713945
+        },
+        "endpoint_error_m": 0.8186953598563611,
+        "icp_accepted": 12,
+        "icp_attempts": 16
+      },
+      {
+        "start_s": 59.11380481719971,
+        "end_s": 69.10008883476257,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 100,
+          "rmse": 0.6984021518517589,
+          "median": 0.7079440476733326,
+          "p95": 0.7771034429019757,
+          "max": 0.9561812742870699
+        },
+        "orientation_deg": {
+          "samples": 100,
+          "rmse": 2.677410667252746,
+          "median": 2.7288282905889387,
+          "p95": 3.3233224386916067,
+          "max": 3.5272945709734893
+        },
+        "endpoint_error_m": 0.569546294961826,
+        "icp_accepted": 9,
+        "icp_attempts": 9
+      },
+      {
+        "start_s": 69.10008883476257,
+        "end_s": 79.11380887031555,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 100,
+          "rmse": 0.5426125540780473,
+          "median": 0.5471781835982887,
+          "p95": 0.5993428800667653,
+          "max": 0.6259094461366216
+        },
+        "orientation_deg": {
+          "samples": 100,
+          "rmse": 5.270038377644658,
+          "median": 4.567094683782692,
+          "p95": 8.08701463542402,
+          "max": 9.077325829709062
+        },
+        "endpoint_error_m": 0.6259094461366216,
+        "icp_accepted": 4,
+        "icp_attempts": 11
+      },
+      {
+        "start_s": 79.11380887031555,
+        "end_s": 113.6996717453003,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 343,
+          "rmse": 0.3945231737357498,
+          "median": 0.1388735001239725,
+          "p95": 0.8623509672457044,
+          "max": 1.0008445617634767
+        },
+        "orientation_deg": {
+          "samples": 343,
+          "rmse": 3.279490298962179,
+          "median": 3.204266977497223,
+          "p95": 4.881747529476591,
+          "max": 8.373925584722734
+        },
+        "endpoint_error_m": 0.05458084499556429,
+        "icp_accepted": 34,
+        "icp_attempts": 34
+      }
+    ],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 98,
+      "icp_attempts": 109,
+      "last_relative_s": 113.3984637260437,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.05011272430419922,
+        "lidar": 0.10797929763793945,
+        "radar": 0.10535287857055664
+      },
+      "processing_wall_p50_p95_max_s": [
+        6.712e-06,
+        0.0002775373999999998,
+        0.017688233
+      ],
+      "queue_peak_events": 54,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 921,
+      "received_messages": {
+        "imu": 11476,
+        "lidar": 1147,
+        "radar": 1147
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 235.086911083,
+      "clock_lag_p50_p95_max_s": [
+        0.4247443675994873,
+        0.4471529483795166,
+        0.4593648910522461
+      ],
+      "expected_messages": {
+        "/imu/data": 11476,
+        "/ti_mmwave/radar_scan_pcl_0": 1147,
+        "/livox/lidar": 1147
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  },
+  {
+    "name": "Smoke20",
+    "sequence": "smoke20",
+    "variant": "doppler_off",
+    "run": "<ROOT>/outputs/7e_paper_suite_v1/batch_vd0h1vr6/smoke20_doppler_off/runs/smoke20_xvj37k50",
+    "metrics": {
+      "ate_position_m": {
+        "samples": 1084,
+        "rmse": 74.87121384616545,
+        "median": 7.093624109692856,
+        "p95": 177.92389841441076,
+        "max": 212.1965357521138
+      },
+      "ate_orientation_deg": {
+        "samples": 1084,
+        "rmse": 4.229347803202171,
+        "median": 4.145613971865059,
+        "p95": 6.656442974374585,
+        "max": 9.849447165579969
+      },
+      "rpe_seconds": {
+        "1": {
+          "translation_m": {
+            "samples": 1074,
+            "rmse": 2.84095791076259,
+            "median": 1.2983196671681885,
+            "p95": 5.89731311318965,
+            "max": 6.666699488419415
+          },
+          "rotation_deg": {
+            "samples": 1074,
+            "rmse": 1.8043952430642125,
+            "median": 0.9177234526573661,
+            "p95": 3.6098093206875608,
+            "max": 7.007634709967767
+          }
+        },
+        "5": {
+          "translation_m": {
+            "samples": 1034,
+            "rmse": 13.739147653968912,
+            "median": 6.541282369729906,
+            "p95": 28.158028400962845,
+            "max": 31.971436510090907
+          },
+          "rotation_deg": {
+            "samples": 1034,
+            "rmse": 3.4226337810541754,
+            "median": 2.4712511880180683,
+            "p95": 6.243409709828034,
+            "max": 9.228056188141135
+          }
+        }
+      },
+      "compared_interval_s": [
+        5.017330646514893,
+        113.3984637260437
+      ],
+      "excluded_interpolated_samples": 0,
+      "endpoint_error_m": 212.1965357521138
+    },
+    "phases": [
+      {
+        "start_s": 0.0,
+        "end_s": 43.69940900802612,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 387,
+          "rmse": 0.43838180962217344,
+          "median": 0.2235050237820443,
+          "p95": 0.7278368476057137,
+          "max": 0.7668827851117099
+        },
+        "orientation_deg": {
+          "samples": 387,
+          "rmse": 2.419398642996052,
+          "median": 1.536698667155144,
+          "p95": 4.055557434745324,
+          "max": 8.38906360844651
+        },
+        "endpoint_error_m": 0.674249207593712,
+        "icp_accepted": 39,
+        "icp_attempts": 39
+      },
+      {
+        "start_s": 43.69940900802612,
+        "end_s": 59.11380481719971,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 154,
+          "rmse": 2.6774374359782542,
+          "median": 0.8959914223611447,
+          "p95": 5.9591386550296725,
+          "max": 6.903239387742713
+        },
+        "orientation_deg": {
+          "samples": 154,
+          "rmse": 4.202654715533687,
+          "median": 4.234589989138669,
+          "p95": 5.6789078706424645,
+          "max": 6.584366731199892
+        },
+        "endpoint_error_m": 6.903239387742713,
+        "icp_accepted": 8,
+        "icp_attempts": 16
+      },
+      {
+        "start_s": 59.11380481719971,
+        "end_s": 69.10008883476257,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 100,
+          "rmse": 16.42248494052864,
+          "median": 15.01790822274491,
+          "p95": 24.573227215575617,
+          "max": 25.80016623590198
+        },
+        "orientation_deg": {
+          "samples": 100,
+          "rmse": 4.01125157259646,
+          "median": 4.159718919643013,
+          "p95": 4.946913595661591,
+          "max": 5.29393316956795
+        },
+        "endpoint_error_m": 25.80016623590198,
+        "icp_accepted": 0,
+        "icp_attempts": 9
+      },
+      {
+        "start_s": 69.10008883476257,
+        "end_s": 79.11380887031555,
+        "released_smoke_state": 1,
+        "position_m": {
+          "samples": 100,
+          "rmse": 40.6397624385462,
+          "median": 39.60733901239894,
+          "p95": 52.8083905509365,
+          "max": 54.32939951771054
+        },
+        "orientation_deg": {
+          "samples": 100,
+          "rmse": 5.456968653794149,
+          "median": 4.932287526782828,
+          "p95": 7.779208567699129,
+          "max": 8.794757009424474
+        },
+        "endpoint_error_m": 54.32939951771054,
+        "icp_accepted": 0,
+        "icp_attempts": 11
+      },
+      {
+        "start_s": 79.11380887031555,
+        "end_s": 113.6996717453003,
+        "released_smoke_state": 0,
+        "position_m": {
+          "samples": 343,
+          "rmse": 130.9671377528654,
+          "median": 117.4694158104672,
+          "p95": 200.93503097750175,
+          "max": 212.1965357521138
+        },
+        "orientation_deg": {
+          "samples": 343,
+          "rmse": 5.350066787089844,
+          "median": 5.005364182699243,
+          "p95": 6.936962707482068,
+          "max": 9.849447165579969
+        },
+        "endpoint_error_m": 212.1965357521138,
+        "icp_accepted": 0,
+        "icp_attempts": 34
+      }
+    ],
+    "runtime": {
+      "completed": true,
+      "error": null,
+      "icp_accepted": 47,
+      "icp_attempts": 109,
+      "last_relative_s": 113.3984637260437,
+      "late_discarded": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      },
+      "lidar_priority_enabled": false,
+      "max_header_gap_s": {
+        "imu": 0.05011272430419922,
+        "lidar": 0.10797929763793945,
+        "radar": 0.10535287857055664
+      },
+      "processing_wall_p50_p95_max_s": [
+        7.115e-06,
+        0.0002881725999999999,
+        0.026738131
+      ],
+      "queue_peak_events": 54,
+      "radar_map_accepted": 0,
+      "radar_map_attempts": 0,
+      "radar_map_blocked_by_lidar": 0,
+      "radar_updates": 0,
+      "received_messages": {
+        "imu": 11476,
+        "lidar": 1147,
+        "radar": 1147
+      },
+      "unprocessed_queue_events": 0,
+      "wall_seconds": 234.908692276,
+      "clock_lag_p50_p95_max_s": [
+        0.4245610237121582,
+        0.44702749252319335,
+        0.458895206451416
+      ],
+      "expected_messages": {
+        "/imu/data": 11476,
+        "/ti_mmwave/radar_scan_pcl_0": 1147,
+        "/livox/lidar": 1147
+      },
+      "missing_from_bag_counts": {
+        "imu": 0,
+        "lidar": 0,
+        "radar": 0
+      }
+    },
+    "delivery_valid": true
+  }
+]
